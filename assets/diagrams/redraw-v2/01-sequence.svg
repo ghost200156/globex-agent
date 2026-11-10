@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1810" viewBox="0 0 2000 1810" role="img" aria-label="Globex · 选购请求时序"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1810" fill="#FFFEF8"/><g fill="#203C55">
+<path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">01</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 选购请求时序</text>
+<text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">主 Agent 直接检索的成功路径；执行事件持续写入并通过 SSE 返回</text>
+<path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 64 241 Q 177.3 238 297 241 Q 316 241 315 260 L 314 340 Q 316 362 296 360 Q 174.6 362 64 359 Q 44 361 46 340 L 45 260 Q 44 240 64 241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 71 245 Q 180 242 289 244 M 310 269 Q 313 306 310 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="180" y="290" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">React 页面</text>
+<text x="180" y="333" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">用户交互</text>
+<path d="M180 360 L180 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M 384 241 Q 497.3 238 617 241 Q 636 241 635 260 L 634 340 Q 636 362 616 360 Q 494.6 362 384 359 Q 364 361 366 340 L 365 260 Q 364 240 384 241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 391 245 Q 500 242 609 244 M 630 269 Q 633 306 630 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="500" y="290" font-size="30.000000000000007" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">API + Runtime</text>
+<text x="500" y="333" font-size="24.68085106382979" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">接收 / 调度 / SSE</text>
+<path d="M500 360 L500 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M 704 241 Q 817.3 238 937 241 Q 956 241 955 260 L 954 340 Q 956 362 936 360 Q 814.6 362 704 359 Q 684 361 686 340 L 685 260 Q 684 240 704 241 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 711 245 Q 820 242 929 244 M 950 269 Q 953 306 950 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="820" y="290" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">MainAgent</text>
+<text x="820" y="333" font-size="20" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">编排 / 会话 / 工具循环</text>
+<path d="M820 360 L820 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M 1024 241 Q 1137.3 238 1257 241 Q 1276 241 1275 260 L 1274 340 Q 1276 362 1256 360 Q 1134.6 362 1024 359 Q 1004 361 1006 340 L 1005 260 Q 1004 240 1024 241 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1031 245 Q 1140 242 1249 244 M 1270 269 Q 1273 306 1270 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1140" y="290" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">模型网关</text>
+<text x="1140" y="333" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">对话 / Embedding</text>
+<path d="M1140 360 L1140 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M 1344 241 Q 1457.3 238 1577 241 Q 1596 241 1595 260 L 1594 340 Q 1596 362 1576 360 Q 1454.6 362 1344 359 Q 1324 361 1326 340 L 1325 260 Q 1324 240 1344 241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1351 245 Q 1460 242 1569 244 M 1590 269 Q 1593 306 1590 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1460" y="290" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">商品检索工具</text>
+<text x="1460" y="333" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">召回与过滤</text>
+<path d="M1460 360 L1460 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M 1684 241 Q 1797.3 238 1917 241 Q 1936 241 1935 260 L 1934 340 Q 1936 362 1916 360 Q 1794.6 362 1684 359 Q 1664 361 1666 340 L 1665 260 Q 1664 240 1684 241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1691 245 Q 1800 242 1909 244 M 1930 269 Q 1933 306 1930 334" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1800" y="290" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">存储（分组）</text>
+<text x="1800" y="333" font-size="24.166666666666668" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">日志 / 会话 / 索引</text>
+<path d="M1800 360 L1800 1570" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<polyline points="180,420 500,420" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="249" y="381" width="182" height="36" rx="9" fill="#FFFEF8"/>
+<text x="340" y="405" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">提交选购需求</text>
+<polyline points="500,490 1800,490" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1012.2" y="451" width="275.6" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1150" y="475" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">登记 run_id / 租约</text>
+<polyline points="500,560 820,560" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="595" y="521" width="130" height="36" rx="9" fill="#FFFEF8"/>
+<text x="660" y="545" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">执行本轮</text>
+<polyline points="820,630 1800,630" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1171.16" y="591" width="277.68" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1310" y="615" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">恢复会话 / 读取偏好</text>
+<polyline points="1800,690 820,690" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="1258" y="651" width="104" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1310" y="675" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">上下文</text>
+<path d="M 679 736 Q 1272.5 733 1892 736 Q 1911 736 1910 755 L 1909 1315 Q 1911 1337 1891 1335 Q 1260 1337 679 1334 Q 659 1336 661 1315 L 660 755 Q 659 735 679 736 Z" fill="#F8F4FC" stroke="#203C55" stroke-width="2.5" stroke-dasharray="9 7"/>
+<path d="M 686 740 Q 1285 737 1884 739 M 1905 764 Q 1908 1065 1905 1309" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="690" y="775" font-size="27" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">loop  按需重复，受预算与循环护栏限制</text>
+<path d="M820 790 L820 1334" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M1140 790 L1140 1334" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M1460 790 L1460 1334" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<path d="M1800 790 L1800 1334" fill="none" stroke="#A8B7C1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+<polyline points="820,830 1140,830" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="915" y="791" width="130" height="36" rx="9" fill="#FFFEF8"/>
+<text x="980" y="815" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">模型推理</text>
+<polyline points="1140,890 820,890" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="889" y="851" width="182" height="36" rx="9" fill="#FFFEF8"/>
+<text x="980" y="875" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">工具调用建议</text>
+<polyline points="820,950 1460,950" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1049" y="911" width="182" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1140" y="935" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">调用商品检索</text>
+<polyline points="1460,1010 1140,1010" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1188.2" y="971" width="223.60000000000002" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1300" y="995" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">查询 Embedding</text>
+<polyline points="1140,1070 1460,1070" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="1235" y="1031" width="130" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1300" y="1055" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">查询向量</text>
+<polyline points="1460,1130 1800,1130" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1491.16" y="1091" width="277.68" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1630" y="1115" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">向量召回 / 商品还原</text>
+<polyline points="1800,1190 1460,1190" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="1565" y="1151" width="130" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1630" y="1175" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">候选商品</text>
+<polyline points="1460,1310 820,1310" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="997" y="1271" width="286" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1140" y="1295" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">过滤与去重后的商品卡</text>
+<polyline points="820,1370 1140,1370" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="837" y="1331" width="286" height="36" rx="9" fill="#FFFEF8"/>
+<text x="980" y="1355" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">结合工具结果生成回答</text>
+<polyline points="1140,1430 820,1430" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="902" y="1391" width="156" height="36" rx="9" fill="#FFFEF8"/>
+<text x="980" y="1415" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">回答文本流</text>
+<polyline points="820,1490 1800,1490" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1151.92" y="1451" width="316.16" height="36" rx="9" fill="#FFFEF8"/>
+<text x="1310" y="1475" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">保存对话与 AgentState</text>
+<polyline points="820,1550 500,1550" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<rect x="595" y="1511" width="130" height="36" rx="9" fill="#FFFEF8"/>
+<text x="660" y="1535" font-size="26" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">本轮结果</text>
+<path d="M 109 1626 Q 981.8 1623 1892 1626 Q 1911 1626 1910 1645 L 1909 1705 Q 1911 1727 1891 1725 Q 963.6 1727 109 1724 Q 89 1726 91 1705 L 90 1645 Q 89 1625 109 1626 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 116 1630 Q 1000 1627 1884 1629 M 1905 1654 Q 1908 1680 1905 1699" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="113" y="1662" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">贯穿执行期间：Runtime 追加事件 → 持久日志 → API 按游标读取 → SSE 推送页面。</text>
+<text x="113" y="1698" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">存储生命线是多个存储的分组；断线可回放，服务重启不续接中断生成。</text>
+<text x="75" y="1763" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">实线：调用；虚线：返回。网页请求在 API 进程执行，不经过 Redis Worker。</text>
+<text x="1925" y="1763" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>

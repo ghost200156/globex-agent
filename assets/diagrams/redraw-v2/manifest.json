@@ -1,0 +1,48 @@
+{
+  "version": "v2",
+  "style": "浅色精简手绘",
+  "artifacts": [
+    {
+      "id": "00-architecture",
+      "name": "系统架构",
+      "width": 2000,
+      "height": 1530
+    },
+    {
+      "id": "01-sequence",
+      "name": "选购请求时序",
+      "width": 2000,
+      "height": 1810
+    },
+    {
+      "id": "02-retrieval-algorithm",
+      "name": "商品检索算法",
+      "width": 1600,
+      "height": 1920
+    },
+    {
+      "id": "03-dataflow-etl",
+      "name": "数据流与建库",
+      "width": 2000,
+      "height": 1640
+    },
+    {
+      "id": "04-core-er",
+      "name": "核心数据关系",
+      "width": 2000,
+      "height": 1600
+    },
+    {
+      "id": "05-agent-rag",
+      "name": "Agent 与 RAG",
+      "width": 2000,
+      "height": 1700
+    },
+    {
+      "id": "06-evaluation-training",
+      "name": "评测与训练数据",
+      "width": 2000,
+      "height": 1770
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1770" viewBox="0 0 2000 1770" role="img" aria-label="Globex · 评测与训练数据"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1770" fill="#FFFEF8"/><g fill="#203C55">
+<path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">06</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 评测与训练数据</text>
+<text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">评测产出证据；离线回流产出候选和样本，不自动训练或发布</text>
+<path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="100" y="260" font-size="32" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">01  评测</text>
+<path d="M 119 311 Q 247 308 382 311 Q 401 311 400 330 L 399 445 Q 401 467 381 465 Q 244 467 119 464 Q 99 466 101 445 L 100 330 Q 99 310 119 311 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 315 Q 250 312 374 314 M 395 339 Q 398 395.25 395 439" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="250" y="360" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">冻结输入</text>
+<text x="250" y="403" font-size="22.586206896551726" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">数据 / 代码 / 模型配置</text>
+<path d="M 619 311 Q 747 308 882 311 Q 901 311 900 330 L 899 445 Q 901 467 881 465 Q 744 467 619 464 Q 599 466 601 445 L 600 330 Q 599 310 619 311 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 626 315 Q 750 312 874 314 M 895 339 Q 898 395.25 895 439" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="750" y="360" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">合同与模型评测</text>
+<text x="750" y="403" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">合同失败即停止</text>
+<text x="750" y="440" font-size="20.7936507936508" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">smoke / dev / release</text>
+<path d="M 1119 311 Q 1247 308 1382 311 Q 1401 311 1400 330 L 1399 445 Q 1401 467 1381 465 Q 1244 467 1119 464 Q 1099 466 1101 445 L 1100 330 Q 1099 310 1119 311 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1126 315 Q 1250 312 1374 314 M 1395 339 Q 1398 395.25 1395 439" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1250" y="360" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">报告与证据</text>
+<text x="1250" y="403" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">账本 / 失败样本</text>
+<text x="1250" y="440" font-size="19.552238805970152" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">质量 / 安全 / 消耗 / 延迟</text>
+<path d="M 1619 311 Q 1747 308 1882 311 Q 1901 311 1900 330 L 1899 445 Q 1901 467 1881 465 Q 1744 467 1619 464 Q 1599 466 1601 445 L 1600 330 Q 1599 310 1619 311 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1626 315 Q 1750 312 1874 314 M 1895 339 Q 1898 395.25 1895 439" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1750" y="360" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">核查与对照</text>
+<text x="1750" y="403" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">verify 一致性</text>
+<text x="1750" y="440" font-size="24.71698113207547" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">compare 基线 / 候选</text>
+<polyline points="400,387 600,387" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="900,387 1100,387" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="1400,387 1600,387" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<text x="100" y="550" font-size="32" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">02  离线回流</text>
+<path d="M 119 631 Q 247 628 382 631 Q 401 631 400 650 L 399 780 Q 401 802 381 800 Q 244 802 119 799 Q 99 801 101 780 L 100 650 Q 99 630 119 631 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 635 Q 250 632 374 634 M 395 659 Q 398 723.5 395 774" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="250" y="680" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">已结束评测</text>
+<text x="250" y="723" font-size="24.259259259259267" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">manifest + results</text>
+<text x="250" y="760" font-size="19.848484848484855" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">ingest → learning_jobs</text>
+<path d="M 619 631 Q 747 628 882 631 Q 901 631 900 650 L 899 780 Q 901 802 881 800 Q 744 802 619 799 Q 599 801 601 780 L 600 650 Q 599 630 619 631 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 626 635 Q 750 632 874 634 M 895 659 Q 898 723.5 895 774" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="750" y="680" font-size="31.428571428571434" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">LearningWorker</text>
+<text x="750" y="723" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">读取证据 / 检查资格</text>
+<text x="750" y="760" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">分区与用途隔离</text>
+<path d="M1250,625 Q1334,662.8 1400,715 L1250,805 L1100,715 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.7"/>
+<text x="1250" y="725" font-size="30" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">证据用途？</text>
+<path d="M 1619 631 Q 1747 628 1882 631 Q 1901 631 1900 650 L 1899 780 Q 1901 802 1881 800 Q 1744 802 1619 799 Q 1599 801 1601 780 L 1600 650 Q 1599 630 1619 631 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1626 635 Q 1750 632 1874 634 M 1895 659 Q 1898 723.5 1895 774" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1750" y="680" font-size="33.00000000000001" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">留出 / release</text>
+<text x="1750" y="723" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">仅诊断</text>
+<text x="1750" y="760" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">不进入提炼与训练准备</text>
+<polyline points="1250,465 1250,510 60,510 60,715 100,715" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="687" y="471" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="750" y="494" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">报告回流</text>
+<polyline points="400,715 600,715" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="900,715 1100,715" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="1400,715 1600,715" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1462" y="670" width="76" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1500" y="693" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">留出</text>
+<text x="100" y="953" font-size="32" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">03A  允许学习的成功证据 → 策略候选</text>
+<path d="M 119 1011 Q 247 1008 382 1011 Q 401 1011 400 1030 L 399 1155 Q 401 1177 381 1175 Q 244 1177 119 1174 Q 99 1176 101 1155 L 100 1030 Q 99 1010 119 1011 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 1015 Q 250 1012 374 1014 M 395 1039 Q 398 1100.75 395 1149" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="250" y="1060" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">提炼待审核策略</text>
+<text x="250" y="1103" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">独立模型提炼</text>
+<text x="250" y="1140" font-size="22.982456140350884" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">strategy_candidates</text>
+<path d="M 619 1011 Q 747 1008 882 1011 Q 901 1011 900 1030 L 899 1155 Q 901 1177 881 1175 Q 744 1177 619 1174 Q 599 1176 601 1155 L 600 1030 Q 599 1010 619 1011 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 626 1015 Q 750 1012 874 1014 M 895 1039 Q 898 1100.75 895 1149" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="750" y="1060" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">验证与人工审核</text>
+<text x="750" y="1103" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">适用 / 反例检查</text>
+<text x="750" y="1140" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">审核绑定精确哈希</text>
+<path d="M 1119 1011 Q 1247 1008 1382 1011 Q 1401 1011 1400 1030 L 1399 1155 Q 1401 1177 1381 1175 Q 1244 1177 1119 1174 Q 1099 1176 1101 1155 L 1100 1030 Q 1099 1010 1119 1011 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1126 1015 Q 1250 1012 1374 1014 M 1395 1039 Q 1398 1100.75 1395 1149" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1250" y="1060" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">显式发布</text>
+<text x="1250" y="1103" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">publish-strategy</text>
+<text x="1250" y="1140" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">需要主动执行</text>
+<path d="M 1619 1011 Q 1747 1008 1882 1011 Q 1901 1011 1900 1030 L 1899 1155 Q 1901 1177 1881 1175 Q 1744 1177 1619 1174 Q 1599 1176 1601 1155 L 1600 1030 Q 1599 1010 1619 1011 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1626 1015 Q 1750 1012 1874 1014 M 1895 1039 Q 1898 1100.75 1895 1149" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1750" y="1060" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">能力注册表</text>
+<text x="1750" y="1103" font-size="24.259259259259267" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">CapabilityRegistry</text>
+<text x="1750" y="1140" font-size="24.716981132075478" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">不写个人偏好或 Skill</text>
+<polyline points="1175,760 1175,870 60,870 60,1092 100,1092" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="599.5" y="829" width="201" height="35" rx="9" fill="#FFFEF8"/>
+<text x="700" y="852" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">成功且允许学习</text>
+<polyline points="400,1092 600,1092" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="900,1092 1100,1092" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="1400,1092 1600,1092" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<text x="100" y="1310" font-size="32" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">03B  开发集失败证据 → 训练数据准备</text>
+<path d="M 119 1371 Q 247 1368 382 1371 Q 401 1371 400 1390 L 399 1515 Q 401 1537 381 1535 Q 244 1537 119 1534 Q 99 1536 101 1515 L 100 1390 Q 99 1370 119 1371 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 1375 Q 250 1372 374 1374 M 395 1399 Q 398 1460.75 395 1509" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="250" y="1420" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">失败诊断</text>
+<text x="250" y="1463" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">training_samples</text>
+<text x="250" y="1500" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">diagnostic</text>
+<path d="M 619 1371 Q 747 1368 882 1371 Q 901 1371 900 1390 L 899 1515 Q 901 1537 881 1535 Q 744 1537 619 1534 Q 599 1536 601 1515 L 600 1390 Q 599 1370 619 1371 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 626 1375 Q 750 1372 874 1374 M 895 1399 Q 898 1460.75 895 1509" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="750" y="1420" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">人工修正</text>
+<text x="750" y="1463" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">提供正确目标</text>
+<text x="750" y="1500" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">绑定冻结环境</text>
+<path d="M 1119 1371 Q 1247 1368 1382 1371 Q 1401 1371 1400 1390 L 1399 1515 Q 1401 1537 1381 1535 Q 1244 1537 1119 1534 Q 1099 1536 1101 1515 L 1100 1390 Q 1099 1370 1119 1371 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1126 1375 Q 1250 1372 1374 1374 M 1395 1399 Q 1398 1460.75 1395 1509" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1250" y="1420" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">校验与审核</text>
+<text x="1250" y="1463" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">prepare-training</text>
+<text x="1250" y="1500" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">人工 review</text>
+<path d="M 1619 1371 Q 1747 1368 1882 1371 Q 1901 1371 1900 1390 L 1899 1515 Q 1901 1537 1881 1535 Q 1744 1537 1619 1534 Q 1599 1536 1601 1515 L 1600 1390 Q 1599 1370 1619 1371 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1626 1375 Q 1750 1372 1874 1374 M 1895 1399 Q 1898 1460.75 1895 1509" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1750" y="1420" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">版本化导出</text>
+<text x="1750" y="1463" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">export</text>
+<text x="1750" y="1500" font-size="24.259259259259256" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">SFT / RL任务分别管理</text>
+<polyline points="1325,760 1450,850 1950,850 1950,1240 60,1240 60,1452 100,1452" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="724.5" y="1199" width="151" height="35" rx="9" fill="#FFFEF8"/>
+<text x="800" y="1222" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">开发集失败</text>
+<polyline points="400,1452 600,1452" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="900,1452 1100,1452" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<polyline points="1400,1452 1600,1452" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<path d="M 119 1601 Q 982 1598 1882 1601 Q 1901 1601 1900 1620 L 1899 1680 Q 1901 1702 1881 1700 Q 964 1702 119 1699 Q 99 1701 101 1680 L 100 1620 Q 99 1600 119 1601 Z" fill="#FFFEFB" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 1605 Q 1000 1602 1874 1604 M 1895 1629 Q 1898 1655 1895 1674" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="123" y="1637" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">release 门禁通过也不自动发布；当前发布门槛未与真实评测报告强制绑定。</text>
+<text x="123" y="1673" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">网页学习采集默认关闭。无正确答案的诊断不作 SFT 目标，此链路不执行参数训练。</text>
+<text x="75" y="1723" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">图示为已有入口与约束；不表示本次重新运行了评测。</text>
+<text x="1925" y="1723" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>

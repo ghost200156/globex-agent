@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 2000 1600" role="img" aria-label="Globex · 核心数据关系"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1600" fill="#FFFEF8"/><g fill="#203C55">
+<path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">04</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 核心数据关系</text>
+<text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">只保留关键字段；实线是声明外键，虚线是应用层逻辑关联</text>
+<path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 159 291 Q 355.6 288 562 291 Q 581 291 580 310 L 579 497 Q 581 519 561 517 Q 351.2 519 159 516 Q 139 518 141 497 L 140 310 Q 139 290 159 291 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 166 295 Q 360 292 554 294 M 575 319 Q 578 414.85 575 491" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="165" y="334" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">conversation_sessions</text>
+<path d="M156 356 Q360 358 564 356" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 179 372 Q 183.52 369 190 372 Q 209 372 208 391 L 207 382 Q 209 404 189 402 Q 183.04 404 179 401 Q 159 403 161 382 L 160 391 Q 159 371 179 372 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 186 376 Q 184 373 182 375 M 203 400 Q 206 388.05 203 376" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="184" y="394" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="225" y="398" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">session_id</text>
+<text x="225" y="441" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">buyer_id</text>
+<text x="225" y="484" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">locale / currency</text>
+<path d="M 159 771 Q 355.6 768 562 771 Q 581 771 580 790 L 579 1020 Q 581 1042 561 1040 Q 351.2 1042 159 1039 Q 139 1041 141 1020 L 140 790 Q 139 770 159 771 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 166 775 Q 360 772 554 774 M 575 799 Q 578 918.5 575 1014" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="165" y="814" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">conversation_messages</text>
+<path d="M156 836 Q360 838 564 836" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 179 852 Q 183.52 849 190 852 Q 209 852 208 871 L 207 862 Q 209 884 189 882 Q 183.04 884 179 881 Q 159 883 161 862 L 160 871 Q 159 851 179 852 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 186 856 Q 184 853 182 855 M 203 880 Q 206 868.05 203 856" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="184" y="874" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="225" y="878" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">id</text>
+<text x="225" y="921" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">session_id / buyer_id</text>
+<text x="225" y="964" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">turn_index / role</text>
+<text x="225" y="1007" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">content</text>
+<path d="M 159 1241 Q 355.6 1238 562 1241 Q 581 1241 580 1260 L 579 1404 Q 581 1426 561 1424 Q 351.2 1426 159 1423 Q 139 1425 141 1404 L 140 1260 Q 139 1240 159 1241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 166 1245 Q 360 1242 554 1244 M 575 1269 Q 578 1341.2 575 1398" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="165" y="1284" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">agent_session_states</text>
+<path d="M156 1306 Q360 1308 564 1306" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 179 1322 Q 183.52 1319 190 1322 Q 209 1322 208 1341 L 207 1332 Q 209 1354 189 1352 Q 183.04 1354 179 1351 Q 159 1353 161 1332 L 160 1341 Q 159 1321 179 1322 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 186 1326 Q 184 1323 182 1325 M 203 1350 Q 206 1338.05 203 1326" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="184" y="1344" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="225" y="1348" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">session_id</text>
+<text x="225" y="1391" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">state_json</text>
+<path d="M 819 291 Q 1040.1 288 1272 291 Q 1291 291 1290 310 L 1289 583 Q 1291 605 1271 603 Q 1035.2 605 819 602 Q 799 604 801 583 L 800 310 Q 799 290 819 291 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 826 295 Q 1045 292 1264 294 M 1285 319 Q 1288 462.15 1285 577" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="825" y="334" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">trade_confirmations</text>
+<path d="M816 356 Q1045 358 1274 356" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 839 372 Q 843.52 369 850 372 Q 869 372 868 391 L 867 382 Q 869 404 849 402 Q 843.04 404 839 401 Q 819 403 821 382 L 820 391 Q 819 371 839 372 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 846 376 Q 844 373 842 375 M 863 400 Q 866 388.05 863 376" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="844" y="394" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="885" y="398" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">confirmation_id</text>
+<path d="M 839 415 Q 843.52 412 850 415 Q 869 415 868 434 L 867 425 Q 869 447 849 445 Q 843.04 447 839 444 Q 819 446 821 425 L 820 434 Q 819 414 839 415 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 846 419 Q 844 416 842 418 M 863 443 Q 866 431.05 863 419" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="844" y="437" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">UQ</text>
+<text x="885" y="441" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">operation_id</text>
+<text x="885" y="484" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">buyer_id / session_id</text>
+<text x="885" y="527" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">action / status</text>
+<text x="885" y="570" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">payload / result</text>
+<path d="M 1529 291 Q 1701.1 288 1882 291 Q 1901 291 1900 310 L 1899 497 Q 1901 519 1881 517 Q 1697.2 519 1529 516 Q 1509 518 1511 497 L 1510 310 Q 1509 290 1529 291 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1536 295 Q 1705 292 1874 294 M 1895 319 Q 1898 414.85 1895 491" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1535" y="334" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">trade_operations</text>
+<path d="M1526 356 Q1705 358 1884 356" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 1549 372 Q 1553.52 369 1560 372 Q 1579 372 1578 391 L 1577 382 Q 1579 404 1559 402 Q 1553.04 404 1549 401 Q 1529 403 1531 382 L 1530 391 Q 1529 371 1549 372 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1556 376 Q 1554 373 1552 375 M 1573 400 Q 1576 388.05 1573 376" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1554" y="394" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="1595" y="398" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">operation_id</text>
+<path d="M 1549 415 Q 1553.52 412 1560 415 Q 1579 415 1578 434 L 1577 425 Q 1579 447 1559 445 Q 1553.04 447 1549 444 Q 1529 446 1531 425 L 1530 434 Q 1529 414 1549 415 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1556 419 Q 1554 416 1552 418 M 1573 443 Q 1576 431.05 1573 419" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1554" y="437" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">UQ</text>
+<text x="1595" y="441" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">confirmation_id</text>
+<text x="1595" y="484" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">approved / result</text>
+<path d="M 819 851 Q 1040.1 848 1272 851 Q 1291 851 1290 870 L 1289 1100 Q 1291 1122 1271 1120 Q 1035.2 1122 819 1119 Q 799 1121 801 1100 L 800 870 Q 799 850 819 851 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 826 855 Q 1045 852 1264 854 M 1285 879 Q 1288 998.5 1285 1094" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="825" y="894" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">orders</text>
+<path d="M816 916 Q1045 918 1274 916" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 839 932 Q 843.52 929 850 932 Q 869 932 868 951 L 867 942 Q 869 964 849 962 Q 843.04 964 839 961 Q 819 963 821 942 L 820 951 Q 819 931 839 932 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 846 936 Q 844 933 842 935 M 863 960 Q 866 948.05 863 936" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="844" y="954" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="885" y="958" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">order_id</text>
+<text x="885" y="1001" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">buyer_id / status</text>
+<text x="885" y="1044" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">total_amount_minor</text>
+<text x="885" y="1087" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">currency</text>
+<path d="M 1529 851 Q 1701.1 848 1882 851 Q 1901 851 1900 870 L 1899 1143 Q 1901 1165 1881 1163 Q 1697.2 1165 1529 1162 Q 1509 1164 1511 1143 L 1510 870 Q 1509 850 1529 851 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1536 855 Q 1705 852 1874 854 M 1895 879 Q 1898 1022.15 1895 1137" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1535" y="894" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">order_items</text>
+<path d="M1526 916 Q1705 918 1884 916" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 1549 932 Q 1553.52 929 1560 932 Q 1579 932 1578 951 L 1577 942 Q 1579 964 1559 962 Q 1553.04 964 1549 961 Q 1529 963 1531 942 L 1530 951 Q 1529 931 1549 932 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1556 936 Q 1554 933 1552 935 M 1573 960 Q 1576 948.05 1573 936" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1554" y="954" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="1595" y="958" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">id</text>
+<path d="M 1549 975 Q 1553.52 972 1560 975 Q 1579 975 1578 994 L 1577 985 Q 1579 1007 1559 1005 Q 1553.04 1007 1549 1004 Q 1529 1006 1531 985 L 1530 994 Q 1529 974 1549 975 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1556 979 Q 1554 976 1552 978 M 1573 1003 Q 1576 991.05 1573 979" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1554" y="997" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">FK</text>
+<text x="1595" y="1001" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">order_id</text>
+<text x="1595" y="1044" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">product_id / sku_id</text>
+<text x="1595" y="1087" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">quantity</text>
+<text x="1595" y="1130" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">unit_price_minor</text>
+<path d="M 819 1251 Q 1040.1 1248 1272 1251 Q 1291 1251 1290 1270 L 1289 1414 Q 1291 1436 1271 1434 Q 1035.2 1436 819 1433 Q 799 1435 801 1414 L 800 1270 Q 799 1250 819 1251 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 826 1255 Q 1045 1252 1264 1254 M 1285 1279 Q 1288 1351.2 1285 1408" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="825" y="1294" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">trade_sku_inventory</text>
+<path d="M816 1316 Q1045 1318 1274 1316" fill="none" stroke="#AAB8C1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 839 1332 Q 843.52 1329 850 1332 Q 869 1332 868 1351 L 867 1342 Q 869 1364 849 1362 Q 843.04 1364 839 1361 Q 819 1363 821 1342 L 820 1351 Q 819 1331 839 1332 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 846 1336 Q 844 1333 842 1335 M 863 1360 Q 866 1348.05 863 1336" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="844" y="1354" font-size="18" font-weight="700" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">PK</text>
+<text x="885" y="1358" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">sku_id</text>
+<text x="885" y="1401" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">product_id / stock</text>
+<polyline points="360,517 360,770" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" />
+<rect x="370" y="629" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="433" y="652" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">会话消息</text>
+<text x="387" y="554" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="408" y="746" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">0..N</text>
+<polyline points="140,390 90,390 90,1340 140,1340" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" />
+<text x="117" y="371" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="101" y="1378" font-size="24" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">0..1</text>
+<text x="65" y="1120" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">快照</text>
+<polyline points="580,390 800,390" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" />
+<rect x="627" y="342" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="690" y="365" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">确认归属</text>
+<text x="605" y="425" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="755" y="425" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">0..N</text>
+<polyline points="1290,420 1510,420" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7" />
+<rect x="1337" y="373" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1400" y="396" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">处理结果</text>
+<text x="1318" y="457" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="1460" y="457" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">0..1</text>
+<polyline points="1290,970 1510,970" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  />
+<rect x="1331" y="922" width="138" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1400" y="945" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">order_id</text>
+<text x="1318" y="1008" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="1460" y="1008" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">0..N</text>
+<path d="M 1419 1301 Q 1640.1 1298 1872 1301 Q 1891 1301 1890 1320 L 1889 1380 Q 1891 1402 1871 1400 Q 1635.2 1402 1419 1399 Q 1399 1401 1401 1380 L 1400 1320 Q 1399 1300 1419 1301 Z" fill="#FFFEFB" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1426 1305 Q 1645 1302 1864 1304 M 1885 1329 Q 1888 1355 1885 1374" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1423" y="1337" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">库存与订单明细没有声明外键。</text>
+<text x="1423" y="1373" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">没有独立 buyers 表。</text>
+<text x="75" y="1553" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">基数按表结构与应用逻辑；业务订单要求非空明细。未展开偏好、Skill、运行日志等表。</text>
+<text x="1925" y="1553" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>

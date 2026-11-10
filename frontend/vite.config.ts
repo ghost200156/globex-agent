@@ -1,8 +1,12 @@
-import { defineConfig } from "vite";
+import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
+  test: {
+    // 见 vitest.setup.ts：Node 26 的原生 localStorage 会遮蔽 jsdom 的 Storage，测试里补内存实现。
+    setupFiles: ["./vitest.setup.ts"],
+  },
   build: {
     rollupOptions: {
       output: {

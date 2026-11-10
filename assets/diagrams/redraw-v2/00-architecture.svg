@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1530" viewBox="0 0 2000 1530" role="img" aria-label="Globex · 系统架构"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1530" fill="#FFFEF8"/><g fill="#203C55">
+<path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">00</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 系统架构</text>
+<text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">一张图看清：页面 → Agent → 工具 → 本地数据</text>
+<path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 119 251 Q 310.7 248 512 251 Q 531 251 530 270 L 529 380 Q 531 402 511 400 Q 306.4 402 119 399 Q 99 401 101 380 L 100 270 Q 99 250 119 251 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 255 Q 315 252 504 254 M 525 279 Q 528 332.5 525 374" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(122,273) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 6 H43 V34 H5 Z M18 42 H31 M24 34 V42 M11 12 H37"/>
+</g>
+<text x="186" y="300" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">React 页面</text>
+<text x="315" y="343" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">对话 · 商品卡 · 交易确认</text>
+<path d="M 889 251 Q 1105.2 248 1332 251 Q 1351 251 1350 270 L 1349 380 Q 1351 402 1331 400 Q 1100.4 402 889 399 Q 869 401 871 380 L 870 270 Q 869 250 889 251 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 896 255 Q 1110 252 1324 254 M 1345 279 Q 1348 332.5 1345 374" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(892,273) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 3 H29 L40 15 V44 H10 Z M29 3 V15 H40 M17 24 H33 M17 31 H33 M17 38 H28"/>
+</g>
+<text x="956" y="300" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">FastAPI</text>
+<text x="1110" y="343" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">AG-UI / SSE 流式接口</text>
+<polyline points="530,295 870,295" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="637" y="254" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="700" y="277" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">提交需求</text>
+<polyline points="870,365 530,365" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="570" y="325" width="260" height="35" rx="9" fill="#FFFEF8"/>
+<text x="700" y="348" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">回答 / 商品 / 事件</text>
+<path d="M 629 541 Q 972.5999999999999 538 1332 541 Q 1351 541 1350 560 L 1349 710 Q 1351 732 1331 730 Q 965.2 732 629 729 Q 609 731 611 710 L 610 560 Q 609 540 629 541 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 636 545 Q 980 542 1324 544 M 1345 569 Q 1348 644.5 1345 704" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(632,563) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 14 Q24 10 36 14 L38 34 Q24 39 10 34 Z M24 12 V5 M21 4 H27 M17 23 V25 M31 23 V25 M19 31 H29 M5 20 V31 M43 20 V31"/>
+</g>
+<text x="696" y="590" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">MainAgent · AgentScope</text>
+<text x="980" y="633" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">会话恢复 · 模型选择 · Skill / 偏好</text>
+<text x="980" y="670" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">理解需求 · 规划 · 调用工具</text>
+<polyline points="1110,400 1110,540" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1117" y="454" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1180" y="477" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">执行本轮</text>
+<path d="M 119 546 Q 286.2 543 462 546 Q 481 546 480 565 L 479 705 Q 481 727 461 725 Q 282.4 727 119 724 Q 99 726 101 705 L 100 565 Q 99 545 119 546 Z" fill="#EFEAF9" stroke="#203C55" stroke-width="2.5" />
+<path d="M 126 550 Q 290 547 454 549 M 475 574 Q 478 644 475 699" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(122,568) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 14 Q24 10 36 14 L38 34 Q24 39 10 34 Z M24 12 V5 M21 4 H27 M17 23 V25 M31 23 V25 M19 31 H29 M5 20 V31 M43 20 V31"/>
+</g>
+<text x="186" y="595" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">专家 Agent</text>
+<text x="290" y="638" font-size="23.750000000000007" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">SearchAgent / TradeAgent</text>
+<text x="290" y="675" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">按需创建，隔离上下文</text>
+<polyline points="610,590 480,590" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="507" y="550" width="76" height="35" rx="9" fill="#FFFEF8"/>
+<text x="545" y="573" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">委派</text>
+<polyline points="480,680 610,680" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="507" y="640" width="76" height="35" rx="9" fill="#FFFEF8"/>
+<text x="545" y="663" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">结果</text>
+<path d="M 1519 541 Q 1696 538 1882 541 Q 1901 541 1900 560 L 1899 705 Q 1901 727 1881 725 Q 1692 727 1519 724 Q 1499 726 1501 705 L 1500 560 Q 1499 540 1519 541 Z" fill="#F9E9EC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1526 545 Q 1700 542 1874 544 M 1895 569 Q 1898 641.75 1895 699" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(1522,563) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 14 Q24 10 36 14 L38 34 Q24 39 10 34 Z M24 12 V5 M21 4 H27 M17 23 V25 M31 23 V25 M19 31 H29 M5 20 V31 M43 20 V31"/>
+</g>
+<text x="1586" y="590" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">外部模型服务</text>
+<text x="1700" y="633" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">对话 · qwen3.8-max</text>
+<text x="1700" y="670" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">向量 · text-embedding-v4</text>
+<polyline points="1350,590 1500,590" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1387" y="552" width="76" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1425" y="575" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">推理</text>
+<path d="M 99 856 Q 707.2 853 1342 856 Q 1361 856 1360 875 L 1359 1065 Q 1361 1087 1341 1085 Q 694.4 1087 99 1084 Q 79 1086 81 1065 L 80 875 Q 79 855 99 856 Z" fill="#F3F8ED" stroke="#203C55" stroke-width="2.5" />
+<path d="M 106 860 Q 720 857 1334 859 M 1355 884 Q 1358 981.5 1355 1059" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="110" y="897" font-size="31" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">业务工具与用例</text>
+<path d="M 124 931 Q 288.75 928 462 931 Q 481 931 480 950 L 479 1035 Q 481 1057 461 1055 Q 285 1057 124 1054 Q 104 1056 106 1035 L 105 950 Q 104 930 124 931 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 131 935 Q 292.5 932 454 934 M 475 959 Q 478 998.75 475 1029" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="292.5" y="980" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">商品检索</text>
+<text x="292.5" y="1023" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">召回 · 过滤 · 去重 · 计价</text>
+<path d="M 524 931 Q 688.75 928 862 931 Q 881 931 880 950 L 879 1035 Q 881 1057 861 1055 Q 685 1057 524 1054 Q 504 1056 506 1035 L 505 950 Q 504 930 524 931 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 531 935 Q 692.5 932 854 934 M 875 959 Q 878 998.75 875 1029" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="692.5" y="980" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">知识与偏好</text>
+<text x="692.5" y="1023" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">品类 RAG · 记忆 · Skill</text>
+<path d="M 924 931 Q 1113.25 928 1312 931 Q 1331 931 1330 950 L 1329 1035 Q 1331 1057 1311 1055 Q 1109 1057 924 1054 Q 904 1056 906 1035 L 905 950 Q 904 930 924 931 Z" fill="#EDF5E6" stroke="#203C55" stroke-width="2.5" />
+<path d="M 931 935 Q 1117.5 932 1304 934 M 1325 959 Q 1328 998.75 1325 1029" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1117.5" y="980" font-size="34" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">交易确认</text>
+<text x="1117.5" y="1023" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">确认后提交本地账本</text>
+<polyline points="970,730 970,855" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="992" y="775" width="126" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1055" y="798" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">调用工具</text>
+<polyline points="1360,965 1445,965 1445,695 1500,695" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="1394.5" y="785" width="101" height="35" rx="9" fill="#FFFEF8"/>
+<text x="1445" y="808" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">向量化</text>
+<path d="M 1519 871 Q 1696 868 1882 871 Q 1901 871 1900 890 L 1899 986 Q 1901 1008 1881 1006 Q 1692 1008 1519 1005 Q 1499 1007 1501 986 L 1500 890 Q 1499 870 1519 871 Z" fill="#FFFEFB" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1526 875 Q 1700 872 1874 874 M 1895 899 Q 1898 944.8 1895 980" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<text x="1523" y="907" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">可选，当前未启用</text>
+<text x="1523" y="943" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">Redis / 队列 Worker</text>
+<text x="1523" y="979" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">BM25 混合召回 / HTTP 精排</text>
+<path d="M 99 1211 Q 981.6 1208 1902 1211 Q 1921 1211 1920 1230 L 1919 1365 Q 1921 1387 1901 1385 Q 963.1999999999999 1387 99 1384 Q 79 1386 81 1365 L 80 1230 Q 79 1210 99 1211 Z" fill="#FCF6E2" stroke="#203C55" stroke-width="2.5" />
+<path d="M 106 1215 Q 1000 1212 1894 1214 M 1915 1239 Q 1918 1306.25 1915 1359" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<path d="M 124 1231 Q 374.5 1228 637 1231 Q 656 1231 655 1250 L 654 1345 Q 656 1367 636 1365 Q 369 1367 124 1364 Q 104 1366 106 1345 L 105 1250 Q 104 1230 124 1231 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 131 1235 Q 380 1232 629 1234 M 650 1259 Q 653 1304.25 650 1339" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(127,1253) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 3 L44 14 L24 25 L4 14 Z M4 14 V35 L24 46 L44 35 V14 M24 25 V46"/>
+</g>
+<text x="191" y="1280" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">样例商品目录</text>
+<text x="380" y="1323" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">Product / SKU / 商品事实</text>
+<path d="M 744 1231 Q 994.5 1228 1257 1231 Q 1276 1231 1275 1250 L 1274 1345 Q 1276 1367 1256 1365 Q 989 1367 744 1364 Q 724 1366 726 1345 L 725 1250 Q 724 1230 744 1231 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 751 1235 Q 1000 1232 1249 1234 M 1270 1259 Q 1273 1304.25 1270 1339" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(747,1253) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 11 C6 1 42 1 42 11 C42 22 6 22 6 11 M6 11 V36 C6 47 42 47 42 36 V11 M6 24 C6 34 42 34 42 24"/>
+</g>
+<text x="811" y="1280" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Qdrant 本地索引</text>
+<text x="1000" y="1323" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">商品向量 · 品类知识向量</text>
+<path d="M 1364 1231 Q 1614.5 1228 1877 1231 Q 1896 1231 1895 1250 L 1894 1345 Q 1896 1367 1876 1365 Q 1609 1367 1364 1364 Q 1344 1366 1346 1345 L 1345 1250 Q 1344 1230 1364 1231 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
+<path d="M 1371 1235 Q 1620 1232 1869 1234 M 1890 1259 Q 1893 1304.25 1890 1339" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
+<g transform="translate(1367,1253) scale(0.875)" fill="none" stroke="#203C55" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 11 C6 1 42 1 42 11 C42 22 6 22 6 11 M6 11 V36 C6 47 42 47 42 36 V11 M6 24 C6 34 42 34 42 24"/>
+</g>
+<text x="1431" y="1280" font-size="34" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">SQLite / 会话存储</text>
+<text x="1620" y="1323" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">运行 · 偏好 · 确认 · 订单</text>
+<polyline points="720,1085 720,1210" fill="none" stroke="#203C55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#arrow)"/>
+<rect x="763.5" y="1139" width="393" height="35" rx="9" fill="#FFFEF8"/>
+<text x="960" y="1162" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">读取商品与索引 / 读写业务记录</text>
+<text x="75" y="1483" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">运行记录可回放；重启不续接中断生成。商品为样例，未接真实支付与物流。</text>
+<text x="1925" y="1483" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>

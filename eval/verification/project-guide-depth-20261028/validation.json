@@ -1,0 +1,179 @@
+{
+  "chapters": 18,
+  "images": 11,
+  "technical_sections": 34,
+  "characters": 37022,
+  "all_images_exist": true,
+  "sources": {
+    "app/composition.py": {
+      "exists": true,
+      "sha256": "629b52ca6346a234450d17e2233344afa42020a728fb955e6260f6774914a116"
+    },
+    "app/presentation/ag_ui.py": {
+      "exists": true,
+      "sha256": "9c9c19f1aec851add952d895f7d1928a0e4103a4c02b0caad82dd1725ce9d684"
+    },
+    "app/application/agent_runtime.py": {
+      "exists": true,
+      "sha256": "db5b7cd4c5ed242f3738132d51dd6e0a5dce9b257402151d6bcdb9b44a9f7a9b"
+    },
+    "app/application/agents/orchestrator.py": {
+      "exists": true,
+      "sha256": "04e8a0535b1493bd8a2a6565fecff452bed8034730cca37fef18c8bbd7b5a720"
+    },
+    "app/application/agents/main_agent.py": {
+      "exists": true,
+      "sha256": "a5ace1dd55943056a35d5cd8de67f3387a5619bb09e40511f4ab25d27ed8974e"
+    },
+    "app/application/tools/task_dispatch_tool.py": {
+      "exists": true,
+      "sha256": "619e62425d34649db6f3796640a933c7a187cb795a6d08db098fb1d2336bc0f6"
+    },
+    "app/application/usecases/catalog_search.py": {
+      "exists": true,
+      "sha256": "94bca0f0637c028121d8980049798d1f6c18b5c2ce0d0b931cffa885b8cd46f5"
+    },
+    "app/infrastructure/rag/category_knowledge.py": {
+      "exists": true,
+      "sha256": "f7d252b517f635f12f2f557351a57eba62365950cc83665f0d57a42e3db7a9b5"
+    },
+    "app/infrastructure/rag/knowledge_retrieval.py": {
+      "exists": true,
+      "sha256": "e6b8f35d91b180ee60d8415a7c94229ebe751e8f82a6b8bb8c05ee4f715e3bbd"
+    },
+    "app/application/usecases/confirmation_service.py": {
+      "exists": true,
+      "sha256": "900c083cdf0bf5af02b9df0aa2a8f0b48135de8510b07e201cd20dc9384b1645"
+    },
+    "app/infrastructure/persistence/sql/trade_store.py": {
+      "exists": true,
+      "sha256": "f4ffb88359b6101c9b4c506fc806533e6acc931b4ca963fb3548c98686ff7b16"
+    },
+    "app/infrastructure/context_governance.py": {
+      "exists": true,
+      "sha256": "98071af321bd7e7b7d3de57263d1a277f084e8ab56f8162913f8fa1748507922"
+    },
+    "app/infrastructure/context_compaction.py": {
+      "exists": true,
+      "sha256": "5bb7184ae4feef764c8ba25748205fdf928b30dc9d3ce61980b0ea60f8896ff2"
+    },
+    "app/infrastructure/context_summary.py": {
+      "exists": true,
+      "sha256": "d064a92ac6dfb74f9682e61c69015a01f453dc832186fa030a677e9f59eb820a"
+    },
+    "app/infrastructure/semantic_memory.py": {
+      "exists": true,
+      "sha256": "a0724daae255cf07dd584c616e8cf4dce1ad2643e32cddc0ad1c0d22dbb9f4b0"
+    },
+    "app/application/memory/middleware.py": {
+      "exists": true,
+      "sha256": "e6e1ae0f9b62b70db70ac2a213b74c267d1521dc0bd3b6d2eb0712b65bea851b"
+    },
+    "app/infrastructure/capability_registry.py": {
+      "exists": true,
+      "sha256": "e312e6988fce61d46a82326c9bf400f68d258e35877a3b67cecdfe8100883bf8"
+    },
+    "app/infrastructure/harness_middleware.py": {
+      "exists": true,
+      "sha256": "12cb98a02d5ba439cc19d8f6c5bc2f438b62202d90520a996a4df68db73c883c"
+    },
+    "app/infrastructure/resilience.py": {
+      "exists": true,
+      "sha256": "df6e5e36d8ae54b2dd1c4a93ea5a7d8a9c943d9533e3ebd1152777181a4b885d"
+    },
+    "app/infrastructure/model_counting.py": {
+      "exists": true,
+      "sha256": "1c34902e025bdfe601eb5476a87f0c73052dc1333debe0d9fe508546049955e3"
+    },
+    "app/infrastructure/model_registry.py": {
+      "exists": true,
+      "sha256": "fcea6589180a3227fa61932ef62ea20d7bbaf1ef0cb899bb7c5014bea0d800ac"
+    },
+    "app/application/automation.py": {
+      "exists": true,
+      "sha256": "ffc89e1b7f25081e89bd3eb5e286cf43bd2fde5ef1a36c05aae8d499e9b80116"
+    },
+    "app/application/retrieval_evaluation.py": {
+      "exists": true,
+      "sha256": "070f243c73d2d91ea56eceefc5e3c0b3af086443d488610a67a69393deae2381"
+    },
+    "scripts/eval_regression.py": {
+      "exists": true,
+      "sha256": "8a8bd2b51db69a25325aa8d6fcca22491b91d3fe3d060e7d05624a2e3015cdee"
+    },
+    "scripts/eval/harness/runner.py": {
+      "exists": true,
+      "sha256": "b1b507e356fb1f3d3fcda2fa67a46cb05b45020d2a4bc4fbf7a1501019f8e24c"
+    },
+    "scripts/eval/harness/workflows.py": {
+      "exists": true,
+      "sha256": "2b7e82f2d55029f33894d449d187db37ad606d6918b28f6207ceaf9e5850a666"
+    },
+    "scripts/eval/harness/metrics.py": {
+      "exists": true,
+      "sha256": "940461b808bf58b0b5864f6c16064fb9cd09f95c568aaaf89e87f6bc941b0408"
+    },
+    "eval/harness/v1/suite.json": {
+      "exists": true,
+      "sha256": "9a26cad2458d3cd422f19528a12333e371d16e378830ca98238846ad650bb995"
+    },
+    "app/application/learning.py": {
+      "exists": true,
+      "sha256": "dbcf43e389a0304462238a4830dcd57a651927eb23644f0f73b93b066e423abe"
+    },
+    "app/infrastructure/learning_store.py": {
+      "exists": true,
+      "sha256": "c6554845bd624b76fa16ce277a535f8203f4be0d7d8643b7cd2d8138db3b47d3"
+    },
+    "frontend/src/lib/commerceClient.ts": {
+      "exists": true,
+      "sha256": "5f9ad190f3be753da4fd9f3ea34940db0a38ad69b06a283b2b22c88b0675156f"
+    },
+    "frontend/src/lib/recoveringFetch.ts": {
+      "exists": true,
+      "sha256": "4723d75fd480bdd172a3dc14c13a0413b5a7bd45a8b470c8e5ea792743259ed4"
+    }
+  },
+  "model_calls_this_task": 0,
+  "business_code_modified": false,
+  "diagram_visual_review": "七张既有手绘图加四张SVG机制图；深讲版图形另行目视检查。",
+  "tutorial_unchanged": true,
+  "prior_business_sources_unchanged": true,
+  "assets": {
+    "": 200,
+    "diagrams/00-architecture.png": 200,
+    "diagrams/01-sequence.png": 200,
+    "diagrams/event-replay.svg": 200,
+    "diagrams/05-agent-rag.png": 200,
+    "diagrams/tool-call-loop.svg": 200,
+    "diagrams/02-retrieval-algorithm.png": 200,
+    "diagrams/03-dataflow-etl.png": 200,
+    "diagrams/04-core-er.png": 200,
+    "diagrams/context-evidence.svg": 200,
+    "diagrams/06-evaluation-learning.png": 200,
+    "diagrams/paired-bootstrap.svg": 200
+  },
+  "svg_mime": {
+    "context-evidence.svg": "image/svg+xml",
+    "event-replay.svg": "image/svg+xml",
+    "paired-bootstrap.svg": "image/svg+xml",
+    "tool-call-loop.svg": "image/svg+xml"
+  },
+  "subsection_links": 58,
+  "literal_bold_markers": 0,
+  "visual_review": {
+    "all_four_new_figures_opened": true,
+    "chapter05_subsection_navigation_checked": true,
+    "heading_top_px": 27.8,
+    "viewport_width": 833,
+    "page_width": 833
+  },
+  "preview_url": "http://127.0.0.1:18773/",
+  "arithmetic": {
+    "bm25_A": 0.523548346501579,
+    "bm25_B": 0.6671019253810441,
+    "ndcg": 0.6713860725233041,
+    "paired_reduction": 0.44545454545454544
+  },
+  "table_column_errors": []
+}

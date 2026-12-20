@@ -2481,7 +2481,7 @@ main {
   }
 }
 
-/* Globex 工作台：冰蓝底色、柔和插画与清晰的阅读层次。 */
+/* Orion 工作台：冰蓝底色、柔和插画与清晰的阅读层次。 */
 :root {
   --paper: #f3f6fc;
   --sidebar-width: 220px;
@@ -2497,9 +2497,9 @@ main {
 }
 body { background: #f3f6fc; }
 ::selection { background: #e1dfff; color: #454477; }
-.globex-workbench { min-height: 100vh; isolation: isolate; }
+.orion-workbench { min-height: 100vh; isolation: isolate; }
 .workbench-atmosphere { position: fixed; inset: 0 0 0 var(--sidebar-width); z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 90% 35%, #dbe4fa 0, transparent 70%), #f3f6fc; }
-.workbench-atmosphere::before { content: ""; position: absolute; inset: 0; background: url('/assets/globex-atmosphere.png') right center / cover no-repeat; opacity: .27; transition: opacity .35s; }
+.workbench-atmosphere::before { content: ""; position: absolute; inset: 0; background: url('/assets/orion-atmosphere.png') right center / cover no-repeat; opacity: .27; transition: opacity .35s; }
 .workbench-atmosphere::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #f3f6fcdb 0%, #f3f6fc78 47%, #f3f6fc10 78%), linear-gradient(0deg, #f3f6fc 0%, transparent 28%); }
 .quiet-background .workbench-atmosphere::before { opacity: 0; }
 .quiet-background .workbench-atmosphere { background: #f3f6fc; }

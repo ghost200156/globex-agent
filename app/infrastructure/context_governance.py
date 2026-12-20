@@ -205,10 +205,10 @@ class ContextAwareAgent(Agent):
     """唯一 SDK 版本适配点：禁止原生按 token 拆散完整买家轮次。"""
     async def _prepare_model_input(self):
         prepared = await super()._prepare_model_input()
-        if getattr(self, '_globex_stable_prefix', False):
+        if getattr(self, '_orion_stable_prefix', False):
             work = governance(self).get('working')
             if work:
-                projector = project_state_messages if getattr(self, '_globex_delta_state', False) else project_working_hint
+                projector = project_state_messages if getattr(self, '_orion_delta_state', False) else project_working_hint
                 prepared['messages'] = projector(prepared['messages'], work)
         return prepared
 
@@ -216,7 +216,7 @@ class ContextAwareAgent(Agent):
         from app.infrastructure.model_recovery import IncompleteModelResponse, input_too_long
         from collections.abc import AsyncIterable
         def preserve(error):
-            self._globex_incomplete_response = error
+            self._orion_incomplete_response = error
             if error.partial_text:
                 self._save_to_context([TextBlock(text=error.partial_text + '\n[本条回答未完成]')], None)
         try:
@@ -259,14 +259,14 @@ class ContextAwareAgent(Agent):
         return wrapped
 
     async def _split_context_for_compression(self, to_reserved_tokens, tools):
-        if not getattr(self, '_globex_layered_split', False):
+        if not getattr(self, '_orion_layered_split', False):
             return await super()._split_context_for_compression(to_reserved_tokens, tools)
         head, tail = compression_parts(self)
         # 摘要请求也采用同次输入内共享，避免业务计数已去重而摘要仍灌入原始重复正文。
-        return share_identical_products(head, compact_rules=getattr(self, '_globex_compact_rules', False)), copy.deepcopy(tail)
+        return share_identical_products(head, compact_rules=getattr(self, '_orion_compact_rules', False)), copy.deepcopy(tail)
 
     async def _compress_context_impl(self, context_config=None, instructions=None):
-        if getattr(self, '_globex_summary_mode', 'native') == 'preserve_prefix' and getattr(self, '_globex_layered_split', False):
+        if getattr(self, '_orion_summary_mode', 'native') == 'preserve_prefix' and getattr(self, '_orion_layered_split', False):
             from app.infrastructure.context_summary import summarize_preserving_prefix
             return await summarize_preserving_prefix(self, context_config or self.context_config, instructions)
         return await super()._compress_context_impl(context_config=context_config, instructions=instructions)
@@ -402,14 +402,14 @@ class LayeredContextMiddleware(MiddlewareBase):
     async def on_system_prompt(self, agent, current_prompt):
         # 静态来源优先级覆盖两种布局；不把当前数值复制进系统提示，不改写历史观察。
         current_prompt += '\n' + CURRENT_OBSERVATION_RULES
-        agent._globex_stable_prefix = self.prompt_layout == 'stable_prefix'
-        agent._globex_delta_state = self.state_mode == 'delta'
-        agent._globex_compact_rules = self.compact_result_rules
+        agent._orion_stable_prefix = self.prompt_layout == 'stable_prefix'
+        agent._orion_delta_state = self.state_mode == 'delta'
+        agent._orion_compact_rules = self.compact_result_rules
         if self.compact_result_rules:
             current_prompt += ('\n商品结果固定规则：archived=true 表示已读结果归档，完整列表及原顺序按 result_ref 回查；历史不能替代当前核验。'
                 'same_business_fields_as 引用的完整商品一定在本次输入内；只共享完全相同业务字段，本批顺序、查询条件、观察时间、证据引用仍以本条为准。')
-        if agent._globex_stable_prefix:
-            delta_rule = ('\nshopping_state 为完整基线，shopping_state_delta 按 base/revision 接续：set 替换字段，remove 删除字段；constraints_set/remove 只更新相应约束。新 snapshot 覆盖之前工作记录；最新买家原文优先。' if agent._globex_delta_state else '')
+        if agent._orion_stable_prefix:
+            delta_rule = ('\nshopping_state 为完整基线，shopping_state_delta 按 base/revision 接续：set 替换字段，remove 删除字段；constraints_set/remove 只更新相应约束。新 snapshot 覆盖之前工作记录；最新买家原文优先。' if agent._orion_delta_state else '')
             return current_prompt + '\n' + SHOPPING_RULES + delta_rule
         work = governance(agent).get('working')
         if not work:
@@ -480,15 +480,15 @@ class LayeredContextMiddleware(MiddlewareBase):
             execution = metadata.get('model_execution')
             # 回退、供应商改名/路由漂移、缺少可核对身份都不能污染主模型校准。
             matching = (execution.get('identity') == identity and execution.get('response_model_matches') is True
-                        if execution else not getattr(model, '_globex_runtime', None))
+                        if execution else not getattr(model, '_orion_runtime', None))
             if actual is not None and raw and matching and not metadata.get('continuations'):
                 ratios = [*ratios, actual/raw][-20:]
-                base_factor = 1.0 if getattr(model, '_globex_counter_metadata', {}).get('method') == 'local_chat_template' else 1.5
+                base_factor = 1.0 if getattr(model, '_orion_counter_metadata', {}).get('method') == 'local_chat_template' else 1.5
                 state['calibration'] = {'identity':identity,'ratios':ratios,'factor':max(base_factor,max(ratios)*1.1)}
             state['last_model'] = {'kind':'business','input_tokens':actual,'output_tokens':val('output_tokens','completion_tokens'), 'estimated_input_tokens':estimated,'elapsed_ms':round((time.monotonic()-started)*1000), 'model_execution': execution}
         params = getattr(model, 'parameters', None)
         if params is not None and getattr(params, 'max_tokens', None) is None:
-            params.max_tokens = min(8192, (getattr(model, '_globex_runtime', None) or {}).get('max_output_tokens', 8192))
+            params.max_tokens = min(8192, (getattr(model, '_orion_runtime', None) or {}).get('max_output_tokens', 8192))
         from app.infrastructure.context_usage import context_request_details
         details = request_diagnostics(messages, actual_tools)
         details['visible_evidence_answer'] = bool(focused)
@@ -657,10 +657,10 @@ class LayeredContextMiddleware(MiddlewareBase):
                 previous = agent.state.summary
                 params = getattr(agent.model, 'parameters', None)
                 if params is not None and getattr(params,'max_tokens',None) is None: params.max_tokens = 8192
-                agent._globex_layered_split = True
-                agent._globex_summary_mode = self.summary_mode
-                agent._globex_summary_count = self.count
-                agent._globex_summary_available = available
+                agent._orion_layered_split = True
+                agent._orion_summary_mode = self.summary_mode
+                agent._orion_summary_count = self.count
+                agent._orion_summary_available = available
                 from app.infrastructure.context_usage import context_call_kind, context_usage_sink
                 kind_token = context_call_kind.set('summary')
                 prior_sink = context_usage_sink.get()
@@ -711,8 +711,8 @@ class LayeredContextMiddleware(MiddlewareBase):
                 finally:
                     context_call_kind.reset(kind_token)
                     context_usage_sink.reset(sink_token)
-                    agent._globex_layered_split = False
-                    agent._globex_summary_mode = 'native'
+                    agent._orion_layered_split = False
+                    agent._orion_summary_mode = 'native'
                 state = governance(agent)
                 state['summary_usage'] = usage_samples
                 state['summary_attempts'] = attempts

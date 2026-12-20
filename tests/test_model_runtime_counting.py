@@ -225,11 +225,11 @@ async def test_counting_identity_tracks_reasoning_template_and_profile_revision(
     model = build(tmp_path, profile())
     try:
         identities = [model_identity(model)]
-        model._globex_runtime['reasoning_parameters'] = {'reasoning_effort': 'high'}
+        model._orion_runtime['reasoning_parameters'] = {'reasoning_effort': 'high'}
         identities.append(model_identity(model))
-        model._globex_runtime['counter'] = {'kind': 'local_chat_template', 'files': {'tokenizer.json': 'changed'}}
+        model._orion_runtime['counter'] = {'kind': 'local_chat_template', 'files': {'tokenizer.json': 'changed'}}
         identities.append(model_identity(model))
-        model._globex_runtime['profile_revision'] = 2
+        model._orion_runtime['profile_revision'] = 2
         identities.append(model_identity(model))
         assert len(set(identities)) == 4
         assert input_limits(model)['output_reserve'] == 4096

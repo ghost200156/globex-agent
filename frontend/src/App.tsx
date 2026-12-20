@@ -356,7 +356,7 @@ export default function App() {
   ];
 
   return (
-    <CatalogMediaProvider request={agent.workspaceRequest}><div className={`globex-workbench ${atmosphere ? "has-atmosphere" : "quiet-background"}`}>
+    <CatalogMediaProvider request={agent.workspaceRequest}><div className={`orion-workbench ${atmosphere ? "has-atmosphere" : "quiet-background"}`}>
       <div className="workbench-atmosphere" aria-hidden="true" />
       {mobileNavOpen && <button className="nav-scrim" aria-label="关闭导航" onClick={() => setMobileNavOpen(false)} />}
       <aside ref={navigationRef} id="workspace-navigation" className={`sidebar ${mobileNavOpen ? "is-open" : ""}`} aria-label="主导航">
@@ -364,11 +364,11 @@ export default function App() {
         <button
           className="brand"
           onClick={() => switchView("shopping")}
-          aria-label="Globex 环球好物首页"
+          aria-label="Orion 环球好物首页"
         >
           <Icon name="globe" className="brand-mark" />
           <span>
-            <span className="brand-name">Globex</span>
+            <span className="brand-name">Orion</span>
             <span className="brand-subtitle">YOUR SHOPPING COMPANION</span>
           </span>
         </button>
@@ -429,7 +429,7 @@ export default function App() {
               <button className="mobile-menu-toggle icon-button" aria-label="打开导航" aria-expanded={mobileNavOpen} aria-controls="workspace-navigation" onClick={() => setMobileNavOpen(!mobileNavOpen)}>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
               </button>
-              <div><div className="breadcrumb"><span>Globex</span><span>／</span><span>环球好物</span></div>
+              <div><div className="breadcrumb"><span>Orion</span><span>／</span><span>环球好物</span></div>
               <h1>{view === "shopping" ? agent.history.find(item => item.id === agent.sessionId)?.title ?? "新的选购" : navItems.find((item) => item.id === (view === "favorites" ? "orders" : view))?.label}</h1></div>
             </div>
             <div className="topbar-actions">
@@ -677,7 +677,7 @@ export default function App() {
               <ShoppingPlans {...planProps} compact />
             </div>}
             <label htmlFor="query" className="sr-only">
-              告诉 Globex 你想寻找的好物
+              告诉 Orion 你想寻找的好物
             </label>
             <button type="button" className="composer-plan-toggle"
               disabled={busy||!!agent.toolApprovals?.length||!!agent.recoverableRunId||agent.confirmations.some(c=>c.status==="pending"&&!c.expired)}
@@ -721,7 +721,7 @@ export default function App() {
             </div>
           </form>
           <footer className="preview-footer">
-            <span>Globex 环球好物</span>
+            <span>Orion 环球好物</span>
             <span>·</span>
             <span>好物跨越距离，选择回到你心里</span>
           </footer>

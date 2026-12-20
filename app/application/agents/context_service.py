@@ -88,7 +88,7 @@ class ContextService:
                     'saved_revision': revision, 'source': 'saved_context_estimate',
                     'model': agent.model.model, 'profile_id': (model_snapshot or {}).get('profile_id'),
                     'context_max': (model_snapshot or {}).get('context_max', window),
-                    'counter_method': (getattr(agent.model, '_globex_counter_metadata', {}) or {}).get('method', 'agentscope_estimate')}
+                    'counter_method': (getattr(agent.model, '_orion_counter_metadata', {}) or {}).get('method', 'agentscope_estimate')}
         except Exception as error:
             # 估算不可用不阻断摘要与手动整理，也不输出买家快照或配置内容。
             logger.warning('上下文占用估算不可用：%s', type(error).__name__)

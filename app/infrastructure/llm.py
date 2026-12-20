@@ -126,9 +126,9 @@ class BudgetCall:
             self.started_at = None
 
 
-_budget_call: ContextVar[BudgetCall | None] = ContextVar("globex_budget_call", default=None)
-_structured_call: ContextVar[bool] = ContextVar("globex_structured_call", default=False)
-_structured_finalizers: ContextVar[list | None] = ContextVar("globex_structured_finalizers", default=None)
+_budget_call: ContextVar[BudgetCall | None] = ContextVar("orion_budget_call", default=None)
+_structured_call: ContextVar[bool] = ContextVar("orion_structured_call", default=False)
+_structured_finalizers: ContextVar[list | None] = ContextVar("orion_structured_finalizers", default=None)
 
 
 class StreamClosingOpenAIChatModel(OpenAIChatModel):
@@ -136,8 +136,8 @@ class StreamClosingOpenAIChatModel(OpenAIChatModel):
 
     def __init__(self, *, runtime=None, **kwargs):
         super().__init__(**kwargs)
-        self._globex_runtime = runtime
-        self._globex_counter_metadata = {'method': 'agentscope_estimate'}
+        self._orion_runtime = runtime
+        self._orion_counter_metadata = {'method': 'agentscope_estimate'}
         self._prefix_tracker = PrefixTracker()
         # 在原生 SDK 最终 create 参数处观察，包含 formatter 与工具 schema 的实际输出。
         # 业务只记指纹；隔离评测可显式安装本地原文证据 sink，不改变供应商参数。
@@ -194,12 +194,12 @@ class StreamClosingOpenAIChatModel(OpenAIChatModel):
         from app.infrastructure.model_counting import local_token_count, CounterUnavailable
         try:
             count = await local_token_count(self, messages, tools)
-            self._globex_counter_metadata = {'method': 'local_chat_template'}
+            self._orion_counter_metadata = {'method': 'local_chat_template'}
             return count
         except (CounterUnavailable, ImportError, OSError, ValueError, TypeError, KeyError) as error:
             # 原因只用枚举，不把本机路径、模型配置或买家输入写进接口。
             reason = str(error) if isinstance(error, CounterUnavailable) else 'tokenizer_unavailable'
-            self._globex_counter_metadata = {'method': 'agentscope_estimate', 'fallback_reason': reason}
+            self._orion_counter_metadata = {'method': 'agentscope_estimate', 'fallback_reason': reason}
             return await super().count_tokens(messages, tools)
 
     def _attach_model_identity(self, response, attempt):
@@ -209,10 +209,10 @@ class StreamClosingOpenAIChatModel(OpenAIChatModel):
         return response
 
     async def _call_api(self, model_name, messages, tools=None, tool_choice=None, **kwargs):
-        if self._globex_runtime:
+        if self._orion_runtime:
             from app.infrastructure.model_counting import count_model_input, input_limits
             from app.infrastructure.context_governance import ContextCapacityError
-            maximum = self._globex_runtime.get('max_output_tokens')
+            maximum = self._orion_runtime.get('max_output_tokens')
             requested = kwargs.get('max_completion_tokens') or kwargs.get('max_tokens') or self.parameters.max_tokens or 8192
             output = min(int(requested), int(maximum)) if maximum else int(requested)
             kwargs.pop('max_tokens', None)

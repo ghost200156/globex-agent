@@ -10,7 +10,7 @@ from pathlib import Path
 
 def model_identity(model) -> str:
     """无配置的旧模型兼容历史校准；新模型按完整计数合同隔离。"""
-    runtime = getattr(model, '_globex_runtime', None)
+    runtime = getattr(model, '_orion_runtime', None)
     base = str(model.model) + '|' + str(getattr(getattr(model, 'client', None), 'base_url', ''))
     if not runtime:
         return base
@@ -19,7 +19,7 @@ def model_identity(model) -> str:
         'profile': runtime.get('profile_id'), 'revision': runtime.get('profile_revision'),
         'fingerprint': runtime.get('fingerprint'), 'base': base,
         'counter': runtime.get('counter'), 'reasoning': runtime.get('reasoning_parameters'),
-        'counter_method': (getattr(model, '_globex_counter_metadata', {}) or {}).get('method', 'agentscope_estimate'),
+        'counter_method': (getattr(model, '_orion_counter_metadata', {}) or {}).get('method', 'agentscope_estimate'),
         'formatter': type(formatter).__module__ + '.' + type(formatter).__qualname__,
         'cache_mode': getattr(formatter, 'mode', None), 'cache_policy': getattr(formatter, 'policy', None),
     }
@@ -28,7 +28,7 @@ def model_identity(model) -> str:
 
 def execution_identity(model, response_models=()) -> dict:
     """观测中只放配置身份，不回传凭据或网关地址。"""
-    runtime = getattr(model, '_globex_runtime', None) or {}
+    runtime = getattr(model, '_orion_runtime', None) or {}
     returned = sorted(set(response_models))
     return {'identity': model_identity(model), 'requested_model': model.model,
             'response_models': returned, 'response_model_matches': returned == [model.model] if returned else None,
@@ -36,7 +36,7 @@ def execution_identity(model, response_models=()) -> dict:
 
 
 def input_limits(model, output_tokens=None) -> dict:
-    runtime = getattr(model, '_globex_runtime', None) or {}
+    runtime = getattr(model, '_orion_runtime', None) or {}
     window = int(model.context_size)
     configured = getattr(getattr(model, 'parameters', None), 'max_tokens', None)
     # 旧配置维持已有的最小预留；模型卡限制小于 8192 时按真实输出上限预留。
@@ -53,7 +53,7 @@ def input_limits(model, output_tokens=None) -> dict:
 
 async def count_model_input(model, messages, tools=None, calibration=None) -> dict:
     raw = await model.count_tokens(messages=messages, tools=tools)
-    metadata = dict(getattr(model, '_globex_counter_metadata', {}) or {})
+    metadata = dict(getattr(model, '_orion_counter_metadata', {}) or {})
     method = metadata.get('method', 'agentscope_estimate')
     identity = model_identity(model)
     calibration = calibration or {}
@@ -98,7 +98,7 @@ def _load_local_tokenizer(directory: str, manifest_json: str):
 
 async def local_token_count(model, messages, tools):
     """返回原始整数，不乘保守系数；不可精算时由调用方退回 SDK 估算。"""
-    runtime = getattr(model, '_globex_runtime', None) or {}
+    runtime = getattr(model, '_orion_runtime', None) or {}
     config = runtime.get('counter') or {}
     if config.get('kind', config.get('method')) != 'local_chat_template':
         raise CounterUnavailable('no_matching_tokenizer')

@@ -60,7 +60,7 @@ async def evaluate(case, registry, settings, model, repetition, arm, *, skill_re
     usage_token = context_usage_sink.set(usage.append); kind_token = context_call_kind.set("learning_evaluation")
     started = time.perf_counter()
     try:
-        prompt, _ = read_prompt(Path("app/application/prompts/globex.yml"))
+        prompt, _ = read_prompt(Path("app/application/prompts/orion.yml"))
         seed = prompt["sub_agents"]["search"]["system_prompt"]
         tools = [build_product_search_tool(CatalogSearchUseCase(InMemoryProductRepository(), hybrid_enabled=True), bus)]
         tools += [tool for tool in build_capability_tools(registry, {"product_search_tool"}, bus) if tool.__name__ == "lookup_strategy_memory_tool"]

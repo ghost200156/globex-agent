@@ -123,7 +123,7 @@ async def test_exhausted_continuation_preserves_partial_in_agent_state(tmp_path,
         restored = AgentState.model_validate_json(agent.state.model_dump_json())
         assert '第1段。第2段。第3段。' in restored.context[-1].get_text_content()
         assert '未完成' in restored.context[-1].get_text_content()
-        assert isinstance(agent._globex_incomplete_response, IncompleteModelResponse)
+        assert isinstance(agent._orion_incomplete_response, IncompleteModelResponse)
     finally:
         await model.client.close()
 
@@ -323,7 +323,7 @@ async def test_capacity_retry_then_exhausted_response_still_persists_partial(tmp
         restored = AgentState.model_validate_json(agent.state.model_dump_json())
         assert len(requests) == 4  # 输入超限一次，正常请求加最多两次续写。
         assert restored.context[-1].get_text_content() == '已生成段落。' * 3 + '\n[本条回答未完成]'
-        assert isinstance(agent._globex_incomplete_response, IncompleteModelResponse)
+        assert isinstance(agent._orion_incomplete_response, IncompleteModelResponse)
     finally:
         ShoppingContext.reset(token)
         await model.client.close()

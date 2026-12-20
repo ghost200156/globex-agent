@@ -647,7 +647,7 @@ wheels = [
 ]
 
 [[package]]
-name = "globex-agent"
+name = "orion-agent"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

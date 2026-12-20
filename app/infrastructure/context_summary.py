@@ -24,7 +24,7 @@ async def summarize_preserving_prefix(agent, config, instructions=None):
         return
     prepared = await agent._prepare_model_input()
     messages = share_identical_products(prepared['messages'],
-        compact_rules=getattr(agent, '_globex_compact_rules', False))
+        compact_rules=getattr(agent, '_orion_compact_rules', False))
     instruction = (config.compression_prompt + '\n本次仅输出一个符合下列 JSON Schema 的 JSON 对象，不加 Markdown，不调用工具。'
         '\n阅读完整历史以延续先前有效要求。近期原文仍会保留；摘要重点记录较早进展与最新有效状态。'
         '\nJSON Schema：' + json.dumps(config.summary_schema, ensure_ascii=False, separators=(',', ':')))
@@ -32,8 +32,8 @@ async def summarize_preserving_prefix(agent, config, instructions=None):
         instruction += '\n' + getattr(instructions, 'text', str(instructions))
     messages.append(UserMsg('context_summary_request', instruction))
     tools = deepcopy(prepared.get('tools') or [])
-    estimated = await agent._globex_summary_count(agent, messages, tools)
-    if estimated > agent._globex_summary_available:
+    estimated = await agent._orion_summary_count(agent, messages, tools)
+    if estimated > agent._orion_summary_available:
         raise ContextCapacityError('完整摘要请求超过安全容量，已保留原状态；请缩小本次任务')
     record_context_diagnostic({'type': 'summary_request', 'mode': 'preserve_prefix',
         'original_tool_count': len(tools), 'estimated_tokens': estimated,

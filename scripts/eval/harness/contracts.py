@@ -108,8 +108,10 @@ def affected_paths(paths):
     result = []
     for raw in paths:
         path = raw.strip().replace('\\', '/')
-        if '/globex-agent/' in path:
-            path = path.split('/globex-agent/', 1)[1]
+        for segment in ('/orion-agent/', '/Orion/', '/globex-agent/'):
+            if segment in path:
+                path = path.split(segment, 1)[1]
+                break
         if path.startswith(WATCHED):
             result.append(path)
     return sorted(set(result))

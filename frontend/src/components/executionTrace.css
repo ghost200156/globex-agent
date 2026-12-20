@@ -52,12 +52,12 @@
 .execution-empty strong{display:block;color:#63709b;font-weight:500}
 .execution-empty p{font-size:12px}
 /* 对话和执行页沿用同一密度，覆盖旧页面的大卡片样式。 */
-.globex-workbench .assistant-response .execution-trace{margin:2px 0 8px;padding:0;border:0;border-radius:0;background:transparent}
-.globex-workbench .assistant-response .execution-run-heading{display:flex}
-.globex-workbench .execution-workspace>.execution-trace{padding:12px;border-radius:10px;background:#ffffffb3}
-.globex-workbench .execution-page-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 0 6px}
-.globex-workbench .execution-page-heading h2{margin:0;font-size:14px}
-.globex-workbench .execution-page-heading p{margin:0;font-size:12px}
+.orion-workbench .assistant-response .execution-trace{margin:2px 0 8px;padding:0;border:0;border-radius:0;background:transparent}
+.orion-workbench .assistant-response .execution-run-heading{display:flex}
+.orion-workbench .execution-workspace>.execution-trace{padding:12px;border-radius:10px;background:#ffffffb3}
+.orion-workbench .execution-page-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 0 6px}
+.orion-workbench .execution-page-heading h2{margin:0;font-size:14px}
+.orion-workbench .execution-page-heading p{margin:0;font-size:12px}
 @keyframes execution-breathe{50%{opacity:.35}}
 @media(max-width:640px){.execution-row summary,.execution-trace .execution-run-heading{min-height:42px}.execution-preview{display:none}.execution-status{margin-left:auto}.execution-duration{display:none}.execution-detail{margin-left:14px;padding:8px}.tool-products-grid{grid-template-columns:minmax(0,1fr)}.tool-products-footer button,.tool-products-note button{min-height:44px}.execution-run-heading small{display:none}}
 @media(prefers-reduced-motion:reduce){.execution-icon.is-live{animation:none}.execution-chevron,.execution-run-chevron{transition:none}}

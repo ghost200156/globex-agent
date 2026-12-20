@@ -77,7 +77,7 @@ async def test_real_main_search_trade_factories_share_frozen_runtime(env):
     env.resources.extend([search, trade])
     assert {agent.model.context_size for agent in (main, search, trade)} == {64000}
     assert {agent.model.model for agent in (main, search, trade)} == {'fixture-main'}
-    assert len({agent.model._globex_runtime['fingerprint'] for agent in (main, search, trade)}) == 1
+    assert len({agent.model._orion_runtime['fingerprint'] for agent in (main, search, trade)}) == 1
     assert len({id(agent.model) for agent in (main, search, trade)}) == 3
     await env.sessions.persist('session')
     raw = await env.store.load('session')

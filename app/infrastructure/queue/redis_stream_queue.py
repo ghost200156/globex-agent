@@ -151,7 +151,7 @@ class ExecutionLease:
         self.valid = False
 
 
-_execution_lease: ContextVar[ExecutionLease | None] = ContextVar("globex_execution_lease", default=None)
+_execution_lease: ContextVar[ExecutionLease | None] = ContextVar("orion_execution_lease", default=None)
 
 
 def current_execution_lease() -> ExecutionLease | None:

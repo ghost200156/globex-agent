@@ -1,7 +1,7 @@
 [project]
-name = "globex-agent"
+name = "orion-agent"
 version = "0.1.0"
-description = "Globex 跨境电商 Agent（AgentScope 版 MVP）：DDD 洋葱架构 + MainAgent/SearchAgent/TradeAgent"
+description = "Orion 跨境导购智能体（AgentScope 版）：DDD 分层 + Supervisor-Workers 多 Agent"
 readme = "README.md"
 # AgentScope 2.x 要求 Python >= 3.11
 requires-python = ">=3.11,<3.14"

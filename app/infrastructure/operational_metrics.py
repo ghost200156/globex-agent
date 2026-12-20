@@ -48,7 +48,7 @@ class RequestObservation:
     token: Token | None = field(default=None, repr=False)
 
 
-_current: ContextVar[RequestObservation | None] = ContextVar('globex_operational_metrics', default=None)
+_current: ContextVar[RequestObservation | None] = ContextVar('orion_operational_metrics', default=None)
 
 
 class MetricsRegistry:

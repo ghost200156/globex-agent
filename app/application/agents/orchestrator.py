@@ -151,7 +151,7 @@ class MainAgentOrchestrator:
         # 两种 HTTP 入口共用锁，防止同进程并发修改同一个 AgentState。
         self._session_locks: dict[str, asyncio.Lock] = {}
         self._native_observer: ContextVar[Callable[[Any], None] | None] = ContextVar(
-            "globex_native_event_observer", default=None,
+            "orion_native_event_observer", default=None,
         )
 
     async def available_skills(self, buyer_id: str | None = None) -> dict:
@@ -551,7 +551,7 @@ class MainAgentOrchestrator:
         raise last_error if last_error else RuntimeError("reply 重试耗尽")
 
     async def _consume_reply(self, session_id: str, agent: Agent, inputs: list[Msg]) -> str:
-        agent._globex_incomplete_response = None
+        agent._orion_incomplete_response = None
         final_text = ""
         interrupted = False
         reply_error: str | None = None
@@ -587,8 +587,8 @@ class MainAgentOrchestrator:
         if interrupted:
             raise asyncio.CancelledError()
         if reply_error:
-            if getattr(agent, '_globex_incomplete_response', None) is not None:
-                raise agent._globex_incomplete_response
+            if getattr(agent, '_orion_incomplete_response', None) is not None:
+                raise agent._orion_incomplete_response
             raise RuntimeError(reply_error)
         from app.application.agents.tool_confirmation import awaiting_event
         if awaiting_event(agent) is not None:

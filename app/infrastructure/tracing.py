@@ -36,7 +36,7 @@ logger = logging.getLogger(__name__)
 
 _initialized = False
 _provider: TracerProvider | None = None
-_correlation: ContextVar[dict[str, str]] = ContextVar("globex_trace_correlation", default={})
+_correlation: ContextVar[dict[str, str]] = ContextVar("orion_trace_correlation", default={})
 _propagator = TraceContextTextMapPropagator()
 _logging_installed = False
 _SAFE_NAME = re.compile(r"^[A-Za-z0-9_.:/{} -]{1,180}$")

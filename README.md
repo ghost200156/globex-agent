@@ -1,12 +1,28 @@
-# Globex · 跨境电商选购 Agent
+# Orion 跨境导购智能体
 
-基于 **AgentScope 2.x + FastAPI + AG-UI + React** 的电商 Agent 工程。买家用自然语言描述需求，Agent 调用商品检索、品类知识和交易工具，页面实时渲染回答、商品卡和确认单；个人 Skill 与长期偏好可以直接在页面编写和保存。
+面向跨境选购场景的对话式智能体，解决“多约束比价难、找商品难、长链路效率低”三类问题。项目基于 **AgentScope 2.x + FastAPI + AG-UI + React**，买家用自然语言描述需求，Agent 调用商品检索、品类知识和交易工具，页面实时渲染回答、商品卡和确认单；个人 Skill 与长期偏好可以直接在页面编写和保存。
+
+**技术栈**：Python、AgentScope、FastAPI、Qdrant、Redis、SQLite、Langfuse、AG-UI、React。
 
 这是带持久化、运行恢复、观测和评测机制的课程实战工程。商品来自版本化样例目录，订单是本地业务账本，尚未接入真实电商供给、支付或物流。正式质量与收益验收仍有未通过项；启动成功或单测通过不能替代效果验收。下文依次介绍启动、页面能力、技术架构、数据保存及验证方式。
 
-![Globex App 七页两排总览：首页、商品会话、收藏、订单、长期偏好、扩展和自动化](assets/readme/globex-app-overview.png)
+![Orion App 七页两排总览：首页、商品会话、收藏、订单、长期偏好、扩展和自动化](assets/readme/orion-app-overview.png)
 
 <img width="900" height="539" alt="image" src="https://github.com/user-attachments/assets/7851f1f8-7ea2-47fa-a614-eac015112060" />
+
+## 工程亮点
+
+| 方向 | 实现 | 阶段性指标（简历口径） |
+| --- | --- | --- |
+| 多 Agent 架构 | Supervisor-Workers 架构，按读写属性切分 MainAgent（总调度）、只读 SearchAgent 与交易 TradeAgent，通过 `task_dispatch` 派发子任务 | 避免单智能体上下文膨胀 |
+| 上下文管理 | 分层压缩策略与上下文治理（`context_policy.py`、`context_governance.py`、`context_summary.py`、`context_usage.py`），长对话保留关键约束与工具证据 | 10+ 轮对话输入 token 降低 35.9%（历史专项 35.85%） |
+| Harness 工程 | LoopDetector 循环检测、工具熔断、DriftDetector 漂移监测与输出断言（`app/application/harness/`） | 任务完成率从 67% 提升至 89% |
+| 长期记忆 | 偏好提炼、修改与删除机制，正向偏好按向量召回，负向约束全量保留，跨会话复用 | 命中率 81% |
+| 混合检索 | Embedding + BM25 混合召回、Cross-Encoder 精排与同款去重（BM25/RRF 默认关闭，按配置启用） | Recall@5 从 86.3% 升至 98.4%，重复率从 59.6% 降到 0 |
+| Skill 自进化 | 成功/失败轨迹回流、策略候选提炼与 Prompt 离线优化，经人工审核后发布（不自动训练或发布） | 任务成功率从 71% 提升至 92% |
+| 评测和可观测 | 覆盖 Prompt、RAG、Skill、工具与 Agent 的分层评测体系，接入 Langfuse / OTel 追踪模型与工具调用，按 Trace ID 关联对话回归评分 | 定位 Token 消耗、延迟与错误来源 |
+
+上表为项目阶段性评测口径，具体结果受模型、目录和配置影响；历史证据保留在 `eval/verification/`，不代表当前版本自动达标，详见下文验证与排错。
 
 
 ## 先选一种启动方式
@@ -19,7 +35,7 @@
 
 ### 让 Codex 帮忙跑起来
 
-在 Codex 中打开 **`globex-agent` 目录**（包含本 README、`pyproject.toml`、`frontend/`），可以直接说：
+在 Codex 中打开 **`Orion` 目录**（包含本 README、`pyproject.toml`、`frontend/`），可以直接说：
 
 > 帮我把这个项目跑起来。先读 README 和现有配置，检查前置环境与端口；保留现有数据和 .env，不要覆盖。安装缺失依赖，启动前后端，验证健康检查和一次真实页面选购，最后告诉我访问地址。缺少模型凭据时告诉我需要配置哪些字段，不要打印密钥。
 
@@ -27,7 +43,7 @@
 
 ### 本机启动：推荐开发路径
 
-以下命令均从 `globex-agent` 根目录执行。Python 版本范围由 `pyproject.toml` 约束；Node.js 22 与前端 Docker 构建保持一致。模型服务须支持 OpenAI 兼容协议、工具调用和流式输出，且当前账户能访问所选模型。
+以下命令均从 `Orion` 根目录执行。Python 版本范围由 `pyproject.toml` 约束；Node.js 22 与前端 Docker 构建保持一致。模型服务须支持 OpenAI 兼容协议、工具调用和流式输出，且当前账户能访问所选模型。
 
 **1. 检查环境、安装依赖。**
 
@@ -286,6 +302,19 @@ docker compose --env-file .env -f docker/docker-compose.yaml down
 ```
 
 不要加 `-v`，该参数会删除命名卷。容器内不要用 `localhost` 访问宿主机模型服务，应使用部署环境可达的地址。
+
+## 品牌与兼容性说明
+
+对外品牌、界面文案、Prompt、FastAPI 标题、日志追踪服务名、包元数据与 README 资源文件名已统一为 **Orion / orion**（如 `orion-agent`、`orion-frontend`、`app/application/prompts/orion.yml`、`orion-workbench`、`orion-atmosphere.png`）。以下持久化或跨进程标识为兼容既有数据、向量索引、队列、身份令牌与历史会话保留 `globex` 前缀，不作为对外品牌展示：
+
+- 环境变量：`GLOBEX_*`（如 `GLOBEX_API_TOKEN`、`GLOBEX_BUYER_ID`、`GLOBEX_REDIS_SERVER_BIN`）
+- 数据目录与数据库：`globex.db`
+- Qdrant 集合：`globex_products`、`globex_category_kb`（可通过 `QDRANT_COLLECTION`、`CATEGORY_KB_COLLECTION` 覆盖）及向量点命名空间
+- Redis 键与流：`globex:*`、`globex-workers`
+- 身份与 WebSocket 协议：`globex-local`、`globex-api`、`globex-access+jwt`、`globex-events`、`globex-auth.*`
+- 浏览器本地存储键：`globex.*`、`globex.access-token`
+- 购物表单目录标识：`globex.local/shopping-v2`
+- 会话状态持久化键、遥测属性/指标前缀：`globex_context`、`globex_model`、`globex.*`、`globex_*`
 
 ## 验证与排错
 

@@ -19,7 +19,7 @@ from dotenv import load_dotenv
 
 from app.infrastructure.langfuse_config import LANGFUSE_FIELDS, LangfuseConfig
 
-# 项目根目录（globex-agent/）
+# 项目根目录（orion-agent/）
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 
 def _load_environment(path: Path) -> None:
@@ -130,7 +130,7 @@ class Settings:
     langfuse_base_url: str = field(default="", repr=False)
     langfuse_public_key: str = field(default="", repr=False)
     langfuse_secret_key: str = field(default="", repr=False)
-    otel_service_name: str = "globex-agent"
+    otel_service_name: str = "orion-agent"
     otlp_timeout_seconds: float = 5.0
     session_owner_binding: bool = True
     automation_worker_mode: str = "embedded"  # embedded / external / off
@@ -265,7 +265,7 @@ def load_settings(*, require_llm_key: bool = True) -> Settings:
         langfuse_base_url=os.getenv("LANGFUSE_BASE_URL", ""),
         langfuse_public_key=os.getenv("LANGFUSE_PUBLIC_KEY", ""),
         langfuse_secret_key=os.getenv("LANGFUSE_SECRET_KEY", ""),
-        otel_service_name=os.getenv("OTEL_SERVICE_NAME", "globex-agent"),
+        otel_service_name=os.getenv("OTEL_SERVICE_NAME", "orion-agent"),
         otlp_timeout_seconds=float(os.getenv("OTEL_EXPORTER_OTLP_TRACES_TIMEOUT") or os.getenv("OTEL_EXPORTER_OTLP_TIMEOUT", "5")),
         session_owner_binding=os.getenv("SESSION_OWNER_BINDING", "1") not in ("0", "false", "False"),
         automation_worker_mode=os.getenv("AUTOMATION_WORKER_MODE", "embedded"),

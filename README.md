@@ -8,7 +8,7 @@
 
 ![Orion App 七页两排总览：首页、商品会话、收藏、订单、长期偏好、扩展和自动化](assets/readme/orion-app-overview.png)
 
-<img width="900" height="539" alt="image" src="https://github.com/user-attachments/assets/7851f1f8-7ea2-47fa-a614-eac015112060" />
+![Orion 首页：欢迎语、三类选购入口与对话输入区](assets/readme/orion-app-home.png)
 
 ## 工程亮点
 

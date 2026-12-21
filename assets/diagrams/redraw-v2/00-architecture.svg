@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1530" viewBox="0 0 2000 1530" role="img" aria-label="Globex · 系统架构"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1530" fill="#FFFEF8"/><g fill="#203C55">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1530" viewBox="0 0 2000 1530" role="img" aria-label="Orion · 系统架构"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1530" fill="#FFFEF8"/><g fill="#203C55">
 <path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
 <path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
 <text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">00</text>
-<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 系统架构</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Orion · 系统架构</text>
 <text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">一张图看清：页面 → Agent → 工具 → 本地数据</text>
 <path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M 119 251 Q 310.7 248 512 251 Q 531 251 530 270 L 529 380 Q 531 402 511 400 Q 306.4 402 119 399 Q 99 401 101 380 L 100 270 Q 99 250 119 251 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
@@ -114,4 +114,4 @@
 <rect x="763.5" y="1139" width="393" height="35" rx="9" fill="#FFFEF8"/>
 <text x="960" y="1162" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">读取商品与索引 / 读写业务记录</text>
 <text x="75" y="1483" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">运行记录可回放；重启不续接中断生成。商品为样例，未接真实支付与物流。</text>
-<text x="1925" y="1483" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>
+<text x="1925" y="1483" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">ORION  /  SOURCE VIEW</text></g></svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1810" viewBox="0 0 2000 1810" role="img" aria-label="Globex · 选购请求时序"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1810" fill="#FFFEF8"/><g fill="#203C55">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1810" viewBox="0 0 2000 1810" role="img" aria-label="Orion · 选购请求时序"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1810" fill="#FFFEF8"/><g fill="#203C55">
 <path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
 <path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
 <text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">01</text>
-<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 选购请求时序</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Orion · 选购请求时序</text>
 <text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">主 Agent 直接检索的成功路径；执行事件持续写入并通过 SSE 返回</text>
 <path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M 64 241 Q 177.3 238 297 241 Q 316 241 315 260 L 314 340 Q 316 362 296 360 Q 174.6 362 64 359 Q 44 361 46 340 L 45 260 Q 44 240 64 241 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
@@ -98,4 +98,4 @@
 <text x="113" y="1662" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">贯穿执行期间：Runtime 追加事件 → 持久日志 → API 按游标读取 → SSE 推送页面。</text>
 <text x="113" y="1698" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">存储生命线是多个存储的分组；断线可回放，服务重启不续接中断生成。</text>
 <text x="75" y="1763" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">实线：调用；虚线：返回。网页请求在 API 进程执行，不经过 Redis Worker。</text>
-<text x="1925" y="1763" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>
+<text x="1925" y="1763" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">ORION  /  SOURCE VIEW</text></g></svg>

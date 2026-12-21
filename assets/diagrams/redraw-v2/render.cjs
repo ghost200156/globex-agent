@@ -58,14 +58,14 @@ function begin(no,title,sub,w=2000,h=1500){
   txt(177,104,title,55,true,'start',true);txt(75,163,sub,27,false,'start');
   stroke(`M75 190 Q${W/2} 194 ${W-75} 188`,'#A8B7C1',1.6);
 }
-function footer(s){txt(75,H-47,s,24,false,'start');txt(W-75,H-47,'GLOBEX  /  SOURCE VIEW',20,false,'end');}
+function footer(s){txt(75,H-47,s,24,false,'start');txt(W-75,H-47,'ORION  /  SOURCE VIEW',20,false,'end');}
 async function save(id,name){
   const svg=p.join('\n')+'</g></svg>';fs.writeFileSync(path.join(root,id+'.svg'),svg);
   await sharp(Buffer.from(svg)).png().toFile(path.join(root,id+'.png'));
   specs.push({id,name,width:W,height:H});
 }
 async function architecture(){
-  begin('00','Globex · 系统架构','一张图看清：页面 → Agent → 工具 → 本地数据',2000,1530);
+  begin('00','Orion · 系统架构','一张图看清：页面 → Agent → 工具 → 本地数据',2000,1530);
   box(100,250,430,150,'React 页面',['对话 · 商品卡 · 交易确认'],'blue','screen');
   box(870,250,480,150,'FastAPI',['AG-UI / SSE 流式接口'],'blue','file');
   arrow([[530,295],[870,295]],'提交需求',700,277);arrow([[870,365],[530,365]],'回答 / 商品 / 事件',700,348);
@@ -90,7 +90,7 @@ async function architecture(){
   footer('运行记录可回放；重启不续接中断生成。商品为样例，未接真实支付与物流。');await save('00-architecture','系统架构');
 }
 async function sequence(){
-  begin('01','Globex · 选购请求时序','主 Agent 直接检索的成功路径；执行事件持续写入并通过 SSE 返回',2000,1810);
+  begin('01','Orion · 选购请求时序','主 Agent 直接检索的成功路径；执行事件持续写入并通过 SSE 返回',2000,1810);
   const xs=[180,500,820,1140,1460,1800];
   const names=[['React 页面','用户交互'],['API + Runtime','接收 / 调度 / SSE'],['MainAgent','编排 / 会话 / 工具循环'],['模型网关','对话 / Embedding'],['商品检索工具','召回与过滤'],['存储（分组）','日志 / 会话 / 索引']];
   names.forEach((n,i)=>{box(xs[i]-135,240,270,120,n[0],[n[1]],i===3?'pink':i===2?'purple':'blue');stroke(`M${xs[i]} 360 L${xs[i]} 1570`,'#A8B7C1',1.8,'6 9');});
@@ -108,7 +108,7 @@ async function sequence(){
   footer('实线：调用；虚线：返回。网页请求在 API 进程执行，不经过 Redis Worker。');await save('01-sequence','选购请求时序');
 }
 async function algorithm(){
-  begin('02','Globex · 商品检索算法','当前默认检索路径；精确 ID 查询与模糊召回分开处理',1600,1920);
+  begin('02','Orion · 商品检索算法','当前默认检索路径；精确 ID 查询与模糊召回分开处理',1600,1920);
   box(470,235,660,130,'输入检索条件',['关键词 / ID / 预算 / 国家 / 规格'],'blue','search');
   arrow([[800,365],[800,420]]);diamond(500,420,600,160,['包含明确商品 / SKU ID？']);
   arrow([[1100,500],[1180,500]],'是',1140,480);
@@ -131,7 +131,7 @@ async function algorithm(){
   footer('当前未配置精排；BM25 + 向量混合分支已实现但未启用，本图不展开。');await save('02-retrieval-algorithm','商品检索算法');
 }
 async function dataflow(){
-  begin('03','Globex · 数据流与建库','上半部分准备索引；下半部分按需读取，商品与知识各走自己的链路',2000,1640);
+  begin('03','Orion · 数据流与建库','上半部分准备索引；下半部分按需读取，商品与知识各走自己的链路',2000,1640);
   const x=[100,600,1100,1600],w=300;
   txt(100,259,'01  启动 / 手动同步',32,true,'start',true);
   const t1=[['商品目录','catalog-v3.jsonl','pink'],['解析与增量比对','仅保留缺失 / 变化项','blue'],['Embedding','分批写入向量','purple'],['商品索引','globex_products','yellow']];
@@ -160,7 +160,7 @@ function table(x,y,w,title,rows,color='blue'){
   return {x,y,w,h};
 }
 async function er(){
-  begin('04','Globex · 核心数据关系','只保留关键字段；实线是声明外键，虚线是应用层逻辑关联',2000,1600);
+  begin('04','Orion · 核心数据关系','只保留关键字段；实线是声明外键，虚线是应用层逻辑关联',2000,1600);
   table(140,290,440,'conversation_sessions',[['PK','session_id'],['','buyer_id'],['','locale / currency']]);
   table(140,770,440,'conversation_messages',[['PK','id'],['','session_id / buyer_id'],['','turn_index / role'],['','content']]);
   table(140,1240,440,'agent_session_states',[['PK','session_id'],['','state_json']]);
@@ -178,7 +178,7 @@ async function er(){
   footer('基数按表结构与应用逻辑；业务订单要求非空明细。未展开偏好、Skill、运行日志等表。');await save('04-core-er','核心数据关系');
 }
 async function agent(){
-  begin('05','Globex · Agent 与 RAG','先准备上下文，按需使用工具，再把证据交回 Agent 继续推理',2000,1700);
+  begin('05','Orion · Agent 与 RAG','先准备上下文，按需使用工具，再把证据交回 Agent 继续推理',2000,1700);
   box(600,245,800,145,'上下文准备',['本轮需求 · 会话 · Prompt · Skill · 长期偏好'],'blue','file');
   arrow([[1000,390],[1000,465]]);
   box(600,465,800,180,'MainAgent · AgentScope',['规划 · 工具调用 · 结果整合 · 回答生成'],'purple','robot');
@@ -199,7 +199,7 @@ async function agent(){
   footer('不是每次都调用工具或专家；RAG 无足够资料时明确不足，不把合成政策资料当作确定事实。');await save('05-agent-rag','Agent 与 RAG');
 }
 async function evaluation(){
-  begin('06','Globex · 评测与训练数据','评测产出证据；离线回流产出候选和样本，不自动训练或发布',2000,1770);
+  begin('06','Orion · 评测与训练数据','评测产出证据；离线回流产出候选和样本，不自动训练或发布',2000,1770);
   const x=[100,600,1100,1600],w=300;
   txt(100,260,'01  评测',32,true,'start',true);
   box(x[0],310,w,155,'冻结输入',['数据 / 代码 / 模型配置'],'blue','file');
@@ -237,7 +237,7 @@ async function main(){
   await architecture();await sequence();await algorithm();await dataflow();await er();await agent();await evaluation();
   fs.writeFileSync(path.join(root,'manifest.json'),JSON.stringify({version:'v2',style:'浅色精简手绘',artifacts:specs},null,2));
   const figures=specs.map(s=>`<figure><figcaption><span>${s.id.slice(0,2)}</span><h2>${esc(s.name)}</h2><nav><a href="${s.id}.png" target="_blank">查看 PNG</a><a href="${s.id}.svg" target="_blank">可编辑 SVG</a></nav></figcaption><a href="${s.id}.png" target="_blank"><img src="${s.id}.png" alt="${esc(s.name)}" loading="lazy"></a></figure>`).join('\n');
-  fs.writeFileSync(path.join(root,'index.html'),`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Globex · 手绘图解 v2</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#203c55;font-family:"Microsoft YaHei",sans-serif}header{max-width:1280px;margin:60px auto 36px;padding:0 24px}h1{font-size:38px;margin:12px 0}p{line-height:1.8;color:#5f7180}main{max-width:1440px;margin:auto;padding:0 24px 80px}figure{margin:28px 0;background:#fffef8;border:1px solid #d8e0e2;border-radius:18px;overflow:hidden}figcaption{padding:20px 28px;display:flex;align-items:center;gap:18px;border-bottom:1px solid #e6e8e1}figcaption span{padding:10px;background:#fff4cc;border-radius:12px;font-weight:bold}h2{margin:0;font-size:23px}nav{margin-left:auto;display:flex;gap:20px}a{color:#315e87;text-decoration:none}img{display:block;width:100%;height:auto}small{font-size:14px;color:#71818a}@media(max-width:600px){figcaption{flex-wrap:wrap}nav{margin-left:0}h1{font-size:29px}}</style><header><small>GLOBEX · 源码图解 / 第二版</small><h1>手绘保留，信息更简洁。</h1><p>架构、时序、算法、数据流、ER、Agent/RAG、评测，共七张。点击图片查看原尺寸；每张都附可编辑 SVG。<br>基于当前源码整理，省略分支在图下注明。旧版完整保留。</p></header><main>${figures}</main></html>`);
+  fs.writeFileSync(path.join(root,'index.html'),`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orion · 手绘图解 v2</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#203c55;font-family:"Microsoft YaHei",sans-serif}header{max-width:1280px;margin:60px auto 36px;padding:0 24px}h1{font-size:38px;margin:12px 0}p{line-height:1.8;color:#5f7180}main{max-width:1440px;margin:auto;padding:0 24px 80px}figure{margin:28px 0;background:#fffef8;border:1px solid #d8e0e2;border-radius:18px;overflow:hidden}figcaption{padding:20px 28px;display:flex;align-items:center;gap:18px;border-bottom:1px solid #e6e8e1}figcaption span{padding:10px;background:#fff4cc;border-radius:12px;font-weight:bold}h2{margin:0;font-size:23px}nav{margin-left:auto;display:flex;gap:20px}a{color:#315e87;text-decoration:none}img{display:block;width:100%;height:auto}small{font-size:14px;color:#71818a}@media(max-width:600px){figcaption{flex-wrap:wrap}nav{margin-left:0}h1{font-size:29px}}</style><header><small>ORION · 源码图解 / 第二版</small><h1>手绘保留，信息更简洁。</h1><p>架构、时序、算法、数据流、ER、Agent/RAG、评测，共七张。点击图片查看原尺寸；每张都附可编辑 SVG。<br>基于当前源码整理，省略分支在图下注明。旧版完整保留。</p></header><main>${figures}</main></html>`);
   console.log(JSON.stringify(specs));
 }
 main().catch(e=>{console.error(e);process.exit(1);});

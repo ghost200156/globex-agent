@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 2000 1600" role="img" aria-label="Globex · 核心数据关系"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1600" fill="#FFFEF8"/><g fill="#203C55">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1600" viewBox="0 0 2000 1600" role="img" aria-label="Orion · 核心数据关系"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1600" fill="#FFFEF8"/><g fill="#203C55">
 <path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
 <path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
 <text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">04</text>
-<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 核心数据关系</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Orion · 核心数据关系</text>
 <text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">只保留关键字段；实线是声明外键，虚线是应用层逻辑关联</text>
 <path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M 159 291 Q 355.6 288 562 291 Q 581 291 580 310 L 579 497 Q 581 519 561 517 Q 351.2 519 159 516 Q 139 518 141 497 L 140 310 Q 139 290 159 291 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
@@ -127,4 +127,4 @@
 <text x="1423" y="1337" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">库存与订单明细没有声明外键。</text>
 <text x="1423" y="1373" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">没有独立 buyers 表。</text>
 <text x="75" y="1553" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">基数按表结构与应用逻辑；业务订单要求非空明细。未展开偏好、Skill、运行日志等表。</text>
-<text x="1925" y="1553" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>
+<text x="1925" y="1553" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">ORION  /  SOURCE VIEW</text></g></svg>

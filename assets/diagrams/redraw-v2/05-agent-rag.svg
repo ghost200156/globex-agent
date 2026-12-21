@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1700" viewBox="0 0 2000 1700" role="img" aria-label="Globex · Agent 与 RAG"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1700" fill="#FFFEF8"/><g fill="#203C55">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1700" viewBox="0 0 2000 1700" role="img" aria-label="Orion · Agent 与 RAG"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1700" fill="#FFFEF8"/><g fill="#203C55">
 <path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
 <path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
 <text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">05</text>
-<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · Agent 与 RAG</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Orion · Agent 与 RAG</text>
 <text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">先准备上下文，按需使用工具，再把证据交回 Agent 继续推理</text>
 <path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M 619 246 Q 992 243 1382 246 Q 1401 246 1400 265 L 1399 370 Q 1401 392 1381 390 Q 984 392 619 389 Q 599 391 601 370 L 600 265 Q 599 245 619 246 Z" fill="#E8F3FC" stroke="#203C55" stroke-width="2.5" />
@@ -86,4 +86,4 @@
 <rect x="1655" y="1377" width="290" height="35" rx="9" fill="#FFFEF8"/>
 <text x="1800" y="1400" font-size="25" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif">信息充分，结束工具循环</text>
 <text x="75" y="1653" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">不是每次都调用工具或专家；RAG 无足够资料时明确不足，不把合成政策资料当作确定事实。</text>
-<text x="1925" y="1653" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>
+<text x="1925" y="1653" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">ORION  /  SOURCE VIEW</text></g></svg>

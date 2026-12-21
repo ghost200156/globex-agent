@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1770" viewBox="0 0 2000 1770" role="img" aria-label="Globex · 评测与训练数据"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1770" fill="#FFFEF8"/><g fill="#203C55">
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1770" viewBox="0 0 2000 1770" role="img" aria-label="Orion · 评测与训练数据"><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#203C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="2000" height="1770" fill="#FFFEF8"/><g fill="#203C55">
 <path d="M 89 56 Q 106.75 53 127 56 Q 146 56 145 75 L 144 95 Q 146 117 126 115 Q 106 117 89 114 Q 69 116 71 95 L 70 75 Q 69 55 89 56 Z" fill="#FFF4CC" stroke="#203C55" stroke-width="2.5" />
 <path d="M 96 60 Q 107.5 57 119 59 M 140 84 Q 143 88 140 89" fill="none" stroke="#203C55" stroke-width="1" opacity=".17"/>
 <text x="107" y="99" font-size="32" font-weight="700" text-anchor="middle" font-family="KaiTi, STKaiti, sans-serif">06</text>
-<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Globex · 评测与训练数据</text>
+<text x="177" y="104" font-size="55" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">Orion · 评测与训练数据</text>
 <text x="75" y="163" font-size="27" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">评测产出证据；离线回流产出候选和样本，不自动训练或发布</text>
 <path d="M75 190 Q1000 194 1925 188" fill="none" stroke="#A8B7C1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 <text x="100" y="260" font-size="32" font-weight="700" text-anchor="start" font-family="KaiTi, STKaiti, sans-serif">01  评测</text>
@@ -113,4 +113,4 @@
 <text x="123" y="1637" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">release 门禁通过也不自动发布；当前发布门槛未与真实评测报告强制绑定。</text>
 <text x="123" y="1673" font-size="25" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">网页学习采集默认关闭。无正确答案的诊断不作 SFT 目标，此链路不执行参数训练。</text>
 <text x="75" y="1723" font-size="24" font-weight="400" text-anchor="start" font-family="Microsoft YaHei, sans-serif">图示为已有入口与约束；不表示本次重新运行了评测。</text>
-<text x="1925" y="1723" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">GLOBEX  /  SOURCE VIEW</text></g></svg>
+<text x="1925" y="1723" font-size="20" font-weight="400" text-anchor="end" font-family="Microsoft YaHei, sans-serif">ORION  /  SOURCE VIEW</text></g></svg>
